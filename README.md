@@ -71,7 +71,13 @@ differ. To compare with the original classifier, set `STUDY_NO_CORRECTION=1`.
 
 If you maintain one of these projects and think a number is wrong, please [open an issue](https://github.com/CodeArchy/ai-authorship-study/issues).
 Corrections are listed at the end of [REPORT.md](REPORT.md). The first one (2026-12-01) removed 188 commits where a tool
-vendor's own staff had been counted as the tool.
+vendor's own staff had been counted as the tool. The same fix is going into CodeArchy itself
+([#102](https://github.com/CodeArchy/codearchy/pull/102)). With a CodeArchy version that has it, `classify.mjs`'s
+correction changes nothing.
+
+## Cite
+
+Use GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)), or the DOI on the Zenodo record.
 
 ## Licence
 

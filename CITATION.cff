@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or these scripts, please cite them as below."
+title: "AI-attributed commits in 62 popular open-source repositories, 2023–2026: data and scripts"
+type: dataset
+authors:
+  - family-names: Yinusa
+    given-names: I. Kennedy
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0009-7713-107X"
+version: 1.0.0
+date-released: 2026-12-01
+license: CC-BY-4.0
+repository-code: "https://github.com/CodeArchy/ai-authorship-study"
+keywords:
+  - AI coding assistants
+  - coding agents
+  - mining software repositories
+  - git
