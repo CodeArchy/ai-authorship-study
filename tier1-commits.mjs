@@ -23,6 +23,8 @@ import { classifyCommit } from './classify.mjs';
 const run = promisify(execFile);
 
 const SINCE = '2023-01-01';
+// The end of the window (exclusive): commits dated before it. Override with STUDY_UNTIL.
+const UNTIL = process.env.STUDY_UNTIL ?? '2026-11-27T00:00:00Z';
 const clones = path.resolve(process.argv[2] ?? 'clones');
 const outFile = path.resolve(process.argv[3] ?? path.join(here, 'results/tier1.json'));
 fs.mkdirSync(clones, { recursive: true });
@@ -51,7 +53,7 @@ async function clone(repo) {
 async function analyse(repo) {
     const started = Date.now();
     const dir = await clone(repo);
-    const { stdout } = await run('git', ['-C', dir, 'log', '--no-merges', `--since=${SINCE}`, `--format=%H${US}%ct${US}%an${US}%ae${US}%B${RS}`, 'HEAD'], { maxBuffer: 1 << 30 });
+    const { stdout } = await run('git', ['-C', dir, 'log', '--no-merges', `--since=${SINCE}`, `--until=${UNTIL}`, `--format=%H${US}%ct${US}%an${US}%ae${US}%B${RS}`, 'HEAD'], { maxBuffer: 1 << 30 });
     const byQuarter = {};
     const agents = {};
     const samples = {};
@@ -79,8 +81,8 @@ async function analyse(repo) {
         samples[a.agent] ??= [];
         if (samples[a.agent].length < 3) samples[a.agent].push({ commit: hash.slice(0, 12), subject: message.split('\n')[0].slice(0, 100), evidence: a.evidence });
     }
-    const headDate = (await run('git', ['-C', dir, 'log', '-1', '--format=%cI', 'HEAD'])).stdout.trim();
-    return { repo, since: SINCE, head: headDate, commits: total, aiCommits: ai, maintenanceBotCommits: maintenance, agents, byQuarter, samples, seconds: Math.round((Date.now() - started) / 1000) };
+    const headDate = (await run('git', ['-C', dir, 'log', '-1', `--until=${UNTIL}`, '--format=%cI', 'HEAD'])).stdout.trim();
+    return { repo, since: SINCE, until: UNTIL, head: headDate, commits: total, aiCommits: ai, maintenanceBotCommits: maintenance, agents, byQuarter, samples, seconds: Math.round((Date.now() - started) / 1000) };
 }
 
 const results = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : {};

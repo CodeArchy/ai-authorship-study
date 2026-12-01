@@ -24,7 +24,7 @@ const out = {};
 for (const repo of REPOS) {
     const dir = path.join(clones, repo.replace('/', '__') + '.git');
     if (!fs.existsSync(dir)) continue;
-    const { stdout } = await run('git', ['-C', dir, 'log', '--no-merges', '--since=2026-01-01', `--format=%an${US}%ae${US}%B${RS}`, 'HEAD'], { maxBuffer: 1 << 30 });
+    const { stdout } = await run('git', ['-C', dir, 'log', '--no-merges', '--since=2026-01-01', `--until=${process.env.STUDY_UNTIL ?? '2026-11-27T00:00:00Z'}`, `--format=%an${US}%ae${US}%B${RS}`, 'HEAD'], { maxBuffer: 1 << 30 });
     const people = new Map(); // email → AI commits
     let aiByPeople = 0;
     let aiByBots = 0;

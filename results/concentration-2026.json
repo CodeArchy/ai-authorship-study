@@ -3,40 +3,40 @@
     "people2026": 236,
     "peopleWithAICommit": 36,
     "shareOfPeopleUsingAI": 15.3,
-    "aiCommitsByPeople": 307,
+    "aiCommitsByPeople": 309,
     "aiCommitsByAgentAccounts": 2,
-    "topPersonShareOfAICommits": 30.3,
-    "top3ShareOfAICommits": 58
+    "topPersonShareOfAICommits": 30.7,
+    "top3ShareOfAICommits": 58.3
   },
   "facebook/react": {
     "people2026": 99,
-    "peopleWithAICommit": 12,
-    "shareOfPeopleUsingAI": 12.1,
-    "aiCommitsByPeople": 48,
+    "peopleWithAICommit": 13,
+    "shareOfPeopleUsingAI": 13.1,
+    "aiCommitsByPeople": 49,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 56.3,
-    "top3ShareOfAICommits": 79.2
+    "topPersonShareOfAICommits": 55.1,
+    "top3ShareOfAICommits": 77.6
   },
   "microsoft/vscode": {
     "people2026": 495,
-    "peopleWithAICommit": 214,
-    "shareOfPeopleUsingAI": 43.2,
-    "aiCommitsByPeople": 10639,
+    "peopleWithAICommit": 215,
+    "shareOfPeopleUsingAI": 43.4,
+    "aiCommitsByPeople": 10646,
     "aiCommitsByAgentAccounts": 369,
     "topPersonShareOfAICommits": 8.4,
     "top3ShareOfAICommits": 22.9
   },
   "microsoft/TypeScript": {
     "people2026": 146,
-    "peopleWithAICommit": 29,
-    "shareOfPeopleUsingAI": 19.9,
-    "aiCommitsByPeople": 407,
+    "peopleWithAICommit": 30,
+    "shareOfPeopleUsingAI": 20.5,
+    "aiCommitsByPeople": 408,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 74.2,
-    "top3ShareOfAICommits": 88.2
+    "topPersonShareOfAICommits": 74,
+    "top3ShareOfAICommits": 88
   },
   "vitejs/vite": {
-    "people2026": 227,
+    "people2026": 226,
     "peopleWithAICommit": 21,
     "shareOfPeopleUsingAI": 9.3,
     "aiCommitsByPeople": 39,
@@ -46,12 +46,12 @@
   },
   "vitest-dev/vitest": {
     "people2026": 195,
-    "peopleWithAICommit": 33,
-    "shareOfPeopleUsingAI": 16.9,
-    "aiCommitsByPeople": 209,
-    "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 62.7,
-    "top3ShareOfAICommits": 84.7
+    "peopleWithAICommit": 39,
+    "shareOfPeopleUsingAI": 20,
+    "aiCommitsByPeople": 258,
+    "aiCommitsByAgentAccounts": 1,
+    "topPersonShareOfAICommits": 66.7,
+    "top3ShareOfAICommits": 84.5
   },
   "nestjs/nest": {
     "people2026": 205,
@@ -73,30 +73,30 @@
   },
   "prisma/prisma": {
     "people2026": 54,
-    "peopleWithAICommit": 37,
-    "shareOfPeopleUsingAI": 68.5,
-    "aiCommitsByPeople": 761,
+    "peopleWithAICommit": 38,
+    "shareOfPeopleUsingAI": 70.4,
+    "aiCommitsByPeople": 784,
     "aiCommitsByAgentAccounts": 2,
-    "topPersonShareOfAICommits": 54.9,
-    "top3ShareOfAICommits": 82.7
+    "topPersonShareOfAICommits": 53.3,
+    "top3ShareOfAICommits": 80.2
   },
   "supabase/supabase": {
     "people2026": 530,
-    "peopleWithAICommit": 88,
-    "shareOfPeopleUsingAI": 16.6,
-    "aiCommitsByPeople": 615,
+    "peopleWithAICommit": 94,
+    "shareOfPeopleUsingAI": 17.7,
+    "aiCommitsByPeople": 652,
     "aiCommitsByAgentAccounts": 98,
-    "topPersonShareOfAICommits": 14.1,
-    "top3ShareOfAICommits": 32.7
+    "topPersonShareOfAICommits": 13.3,
+    "top3ShareOfAICommits": 31.3
   },
   "n8n-io/n8n": {
     "people2026": 415,
-    "peopleWithAICommit": 183,
-    "shareOfPeopleUsingAI": 44.1,
-    "aiCommitsByPeople": 3857,
+    "peopleWithAICommit": 185,
+    "shareOfPeopleUsingAI": 44.6,
+    "aiCommitsByPeople": 3964,
     "aiCommitsByAgentAccounts": 412,
-    "topPersonShareOfAICommits": 6.4,
-    "top3ShareOfAICommits": 17.2
+    "topPersonShareOfAICommits": 6.2,
+    "top3ShareOfAICommits": 16.7
   },
   "excalidraw/excalidraw": {
     "people2026": 40,
@@ -109,66 +109,66 @@
   },
   "shadcn-ui/ui": {
     "people2026": 270,
-    "peopleWithAICommit": 31,
-    "shareOfPeopleUsingAI": 11.5,
-    "aiCommitsByPeople": 59,
+    "peopleWithAICommit": 34,
+    "shareOfPeopleUsingAI": 12.6,
+    "aiCommitsByPeople": 63,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 42.4,
-    "top3ShareOfAICommits": 49.2
+    "topPersonShareOfAICommits": 39.7,
+    "top3ShareOfAICommits": 46
   },
   "tailwindlabs/tailwindcss": {
     "people2026": 77,
-    "peopleWithAICommit": 10,
-    "shareOfPeopleUsingAI": 13,
-    "aiCommitsByPeople": 21,
+    "peopleWithAICommit": 11,
+    "shareOfPeopleUsingAI": 14.3,
+    "aiCommitsByPeople": 26,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 38.1,
-    "top3ShareOfAICommits": 57.1
+    "topPersonShareOfAICommits": 30.8,
+    "top3ShareOfAICommits": 61.5
   },
   "vercel/ai": {
     "people2026": 316,
-    "peopleWithAICommit": 49,
-    "shareOfPeopleUsingAI": 15.5,
-    "aiCommitsByPeople": 263,
+    "peopleWithAICommit": 50,
+    "shareOfPeopleUsingAI": 15.8,
+    "aiCommitsByPeople": 264,
     "aiCommitsByAgentAccounts": 8,
-    "topPersonShareOfAICommits": 55.1,
-    "top3ShareOfAICommits": 67.3
+    "topPersonShareOfAICommits": 54.9,
+    "top3ShareOfAICommits": 67
   },
   "oven-sh/bun": {
     "people2026": 60,
-    "peopleWithAICommit": 14,
-    "shareOfPeopleUsingAI": 23.3,
-    "aiCommitsByPeople": 500,
+    "peopleWithAICommit": 17,
+    "shareOfPeopleUsingAI": 28.3,
+    "aiCommitsByPeople": 504,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 44,
-    "top3ShareOfAICommits": 92.6
+    "topPersonShareOfAICommits": 43.7,
+    "top3ShareOfAICommits": 92.1
   },
   "denoland/deno": {
     "people2026": 180,
-    "peopleWithAICommit": 30,
-    "shareOfPeopleUsingAI": 16.7,
-    "aiCommitsByPeople": 419,
+    "peopleWithAICommit": 31,
+    "shareOfPeopleUsingAI": 17.2,
+    "aiCommitsByPeople": 420,
     "aiCommitsByAgentAccounts": 1,
-    "topPersonShareOfAICommits": 79.5,
-    "top3ShareOfAICommits": 88.3
+    "topPersonShareOfAICommits": 79.3,
+    "top3ShareOfAICommits": 88.1
   },
   "biomejs/biome": {
     "people2026": 237,
-    "peopleWithAICommit": 25,
-    "shareOfPeopleUsingAI": 10.5,
-    "aiCommitsByPeople": 174,
+    "peopleWithAICommit": 31,
+    "shareOfPeopleUsingAI": 13.1,
+    "aiCommitsByPeople": 216,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 67.2,
-    "top3ShareOfAICommits": 82.8
+    "topPersonShareOfAICommits": 56,
+    "top3ShareOfAICommits": 79.6
   },
   "sveltejs/svelte": {
     "people2026": 151,
-    "peopleWithAICommit": 12,
-    "shareOfPeopleUsingAI": 7.9,
-    "aiCommitsByPeople": 25,
+    "peopleWithAICommit": 13,
+    "shareOfPeopleUsingAI": 8.6,
+    "aiCommitsByPeople": 26,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 48,
-    "top3ShareOfAICommits": 64
+    "topPersonShareOfAICommits": 46.2,
+    "top3ShareOfAICommits": 61.5
   },
   "vuejs/core": {
     "people2026": 105,
@@ -181,30 +181,30 @@
   },
   "angular/angular": {
     "people2026": 236,
-    "peopleWithAICommit": 0,
-    "shareOfPeopleUsingAI": 0,
-    "aiCommitsByPeople": 0,
+    "peopleWithAICommit": 3,
+    "shareOfPeopleUsingAI": 1.3,
+    "aiCommitsByPeople": 5,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 0,
-    "top3ShareOfAICommits": 0
+    "topPersonShareOfAICommits": 40,
+    "top3ShareOfAICommits": 100
   },
   "nodejs/node": {
-    "people2026": 465,
-    "peopleWithAICommit": 12,
-    "shareOfPeopleUsingAI": 2.6,
-    "aiCommitsByPeople": 18,
+    "people2026": 464,
+    "peopleWithAICommit": 81,
+    "shareOfPeopleUsingAI": 17.5,
+    "aiCommitsByPeople": 850,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 33.3,
-    "top3ShareOfAICommits": 50
+    "topPersonShareOfAICommits": 29.1,
+    "top3ShareOfAICommits": 68.6
   },
   "withastro/astro": {
     "people2026": 277,
-    "peopleWithAICommit": 25,
-    "shareOfPeopleUsingAI": 9,
-    "aiCommitsByPeople": 31,
-    "aiCommitsByAgentAccounts": 1,
-    "topPersonShareOfAICommits": 12.9,
-    "top3ShareOfAICommits": 29
+    "peopleWithAICommit": 30,
+    "shareOfPeopleUsingAI": 10.8,
+    "aiCommitsByPeople": 40,
+    "aiCommitsByAgentAccounts": 144,
+    "topPersonShareOfAICommits": 10,
+    "top3ShareOfAICommits": 25
   },
   "remix-run/react-router": {
     "people2026": 134,
@@ -225,13 +225,13 @@
     "top3ShareOfAICommits": 83
   },
   "storybookjs/storybook": {
-    "people2026": 280,
-    "peopleWithAICommit": 49,
-    "shareOfPeopleUsingAI": 17.5,
-    "aiCommitsByPeople": 2862,
+    "people2026": 285,
+    "peopleWithAICommit": 54,
+    "shareOfPeopleUsingAI": 18.9,
+    "aiCommitsByPeople": 3001,
     "aiCommitsByAgentAccounts": 197,
-    "topPersonShareOfAICommits": 36.2,
-    "top3ShareOfAICommits": 66.8
+    "topPersonShareOfAICommits": 35.2,
+    "top3ShareOfAICommits": 65.4
   },
   "mui/material-ui": {
     "people2026": 144,
@@ -244,21 +244,21 @@
   },
   "mastra-ai/mastra": {
     "people2026": 453,
-    "peopleWithAICommit": 133,
-    "shareOfPeopleUsingAI": 29.4,
-    "aiCommitsByPeople": 903,
-    "aiCommitsByAgentAccounts": 316,
-    "topPersonShareOfAICommits": 12.5,
-    "top3ShareOfAICommits": 33.1
+    "peopleWithAICommit": 223,
+    "shareOfPeopleUsingAI": 49.2,
+    "aiCommitsByPeople": 4297,
+    "aiCommitsByAgentAccounts": 625,
+    "topPersonShareOfAICommits": 13.3,
+    "top3ShareOfAICommits": 35.3
   },
   "openai/codex": {
     "people2026": 502,
-    "peopleWithAICommit": 48,
-    "shareOfPeopleUsingAI": 9.6,
-    "aiCommitsByPeople": 353,
+    "peopleWithAICommit": 55,
+    "shareOfPeopleUsingAI": 11,
+    "aiCommitsByPeople": 370,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 27.2,
-    "top3ShareOfAICommits": 50.4
+    "topPersonShareOfAICommits": 25.9,
+    "top3ShareOfAICommits": 48.4
   },
   "google-gemini/gemini-cli": {
     "people2026": 348,
@@ -271,21 +271,21 @@
   },
   "cline/cline": {
     "people2026": 135,
-    "peopleWithAICommit": 25,
-    "shareOfPeopleUsingAI": 18.5,
-    "aiCommitsByPeople": 171,
-    "aiCommitsByAgentAccounts": 8,
-    "topPersonShareOfAICommits": 28.1,
-    "top3ShareOfAICommits": 56.7
+    "peopleWithAICommit": 35,
+    "shareOfPeopleUsingAI": 25.9,
+    "aiCommitsByPeople": 218,
+    "aiCommitsByAgentAccounts": 11,
+    "topPersonShareOfAICommits": 22,
+    "top3ShareOfAICommits": 46.8
   },
   "continuedev/continue": {
     "people2026": 54,
-    "peopleWithAICommit": 14,
-    "shareOfPeopleUsingAI": 25.9,
-    "aiCommitsByPeople": 154,
-    "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 50,
-    "top3ShareOfAICommits": 73.4
+    "peopleWithAICommit": 26,
+    "shareOfPeopleUsingAI": 48.1,
+    "aiCommitsByPeople": 189,
+    "aiCommitsByAgentAccounts": 5,
+    "topPersonShareOfAICommits": 41.3,
+    "top3ShareOfAICommits": 60.3
   },
   "django/django": {
     "people2026": 227,
@@ -324,36 +324,36 @@
     "top3ShareOfAICommits": 59.2
   },
   "astral-sh/uv": {
-    "people2026": 159,
-    "peopleWithAICommit": 11,
-    "shareOfPeopleUsingAI": 6.9,
-    "aiCommitsByPeople": 150,
+    "people2026": 158,
+    "peopleWithAICommit": 12,
+    "shareOfPeopleUsingAI": 7.6,
+    "aiCommitsByPeople": 153,
     "aiCommitsByAgentAccounts": 3,
-    "topPersonShareOfAICommits": 89.3,
-    "top3ShareOfAICommits": 94.7
+    "topPersonShareOfAICommits": 87.6,
+    "top3ShareOfAICommits": 93.5
   },
   "langchain-ai/langchain": {
     "people2026": 194,
-    "peopleWithAICommit": 13,
-    "shareOfPeopleUsingAI": 6.7,
-    "aiCommitsByPeople": 30,
-    "aiCommitsByAgentAccounts": 2,
-    "topPersonShareOfAICommits": 30,
-    "top3ShareOfAICommits": 56.7
+    "peopleWithAICommit": 21,
+    "shareOfPeopleUsingAI": 10.8,
+    "aiCommitsByPeople": 120,
+    "aiCommitsByAgentAccounts": 20,
+    "topPersonShareOfAICommits": 37.5,
+    "top3ShareOfAICommits": 64.2
   },
   "huggingface/transformers": {
     "people2026": 704,
-    "peopleWithAICommit": 97,
-    "shareOfPeopleUsingAI": 13.8,
-    "aiCommitsByPeople": 404,
+    "peopleWithAICommit": 100,
+    "shareOfPeopleUsingAI": 14.2,
+    "aiCommitsByPeople": 408,
     "aiCommitsByAgentAccounts": 12,
-    "topPersonShareOfAICommits": 36.1,
-    "top3ShareOfAICommits": 54
+    "topPersonShareOfAICommits": 35.8,
+    "top3ShareOfAICommits": 53.4
   },
   "home-assistant/core": {
     "people2026": 1657,
-    "peopleWithAICommit": 685,
-    "shareOfPeopleUsingAI": 41.3,
+    "peopleWithAICommit": 686,
+    "shareOfPeopleUsingAI": 41.4,
     "aiCommitsByPeople": 5033,
     "aiCommitsByAgentAccounts": 8,
     "topPersonShareOfAICommits": 12,
@@ -361,12 +361,12 @@
   },
   "python/cpython": {
     "people2026": 804,
-    "peopleWithAICommit": 37,
-    "shareOfPeopleUsingAI": 4.6,
-    "aiCommitsByPeople": 451,
+    "peopleWithAICommit": 39,
+    "shareOfPeopleUsingAI": 4.9,
+    "aiCommitsByPeople": 454,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 74.9,
-    "top3ShareOfAICommits": 85.1
+    "topPersonShareOfAICommits": 74.4,
+    "top3ShareOfAICommits": 84.6
   },
   "pandas-dev/pandas": {
     "people2026": 362,
@@ -381,46 +381,46 @@
     "people2026": 251,
     "peopleWithAICommit": 13,
     "shareOfPeopleUsingAI": 5.2,
-    "aiCommitsByPeople": 22,
+    "aiCommitsByPeople": 23,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 36.4,
-    "top3ShareOfAICommits": 54.5
+    "topPersonShareOfAICommits": 34.8,
+    "top3ShareOfAICommits": 56.5
   },
   "BerriAI/litellm": {
     "people2026": 902,
-    "peopleWithAICommit": 195,
-    "shareOfPeopleUsingAI": 21.6,
-    "aiCommitsByPeople": 4739,
+    "peopleWithAICommit": 233,
+    "shareOfPeopleUsingAI": 25.8,
+    "aiCommitsByPeople": 5284,
     "aiCommitsByAgentAccounts": 2332,
-    "topPersonShareOfAICommits": 13.3,
-    "top3ShareOfAICommits": 33.5
+    "topPersonShareOfAICommits": 12,
+    "top3ShareOfAICommits": 30.2
   },
   "open-webui/open-webui": {
     "people2026": 153,
-    "peopleWithAICommit": 21,
-    "shareOfPeopleUsingAI": 13.7,
-    "aiCommitsByPeople": 123,
+    "peopleWithAICommit": 22,
+    "shareOfPeopleUsingAI": 14.4,
+    "aiCommitsByPeople": 124,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 76.4,
-    "top3ShareOfAICommits": 82.1
+    "topPersonShareOfAICommits": 75.8,
+    "top3ShareOfAICommits": 81.5
   },
   "golang/go": {
     "people2026": 374,
-    "peopleWithAICommit": 3,
-    "shareOfPeopleUsingAI": 0.8,
-    "aiCommitsByPeople": 15,
+    "peopleWithAICommit": 4,
+    "shareOfPeopleUsingAI": 1.1,
+    "aiCommitsByPeople": 21,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 53.3,
-    "top3ShareOfAICommits": 100
+    "topPersonShareOfAICommits": 38.1,
+    "top3ShareOfAICommits": 85.7
   },
   "kubernetes/kubernetes": {
     "people2026": 667,
-    "peopleWithAICommit": 3,
-    "shareOfPeopleUsingAI": 0.4,
-    "aiCommitsByPeople": 7,
+    "peopleWithAICommit": 7,
+    "shareOfPeopleUsingAI": 1,
+    "aiCommitsByPeople": 11,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 57.1,
-    "top3ShareOfAICommits": 100
+    "topPersonShareOfAICommits": 36.4,
+    "top3ShareOfAICommits": 63.6
   },
   "ollama/ollama": {
     "people2026": 80,
@@ -451,33 +451,33 @@
   },
   "grafana/grafana": {
     "people2026": 563,
-    "peopleWithAICommit": 153,
-    "shareOfPeopleUsingAI": 27.2,
-    "aiCommitsByPeople": 1513,
+    "peopleWithAICommit": 158,
+    "shareOfPeopleUsingAI": 28.1,
+    "aiCommitsByPeople": 1657,
     "aiCommitsByAgentAccounts": 97,
-    "topPersonShareOfAICommits": 21.5,
-    "top3ShareOfAICommits": 33
+    "topPersonShareOfAICommits": 25,
+    "top3ShareOfAICommits": 35.5
   },
   "caddyserver/caddy": {
     "people2026": 152,
-    "peopleWithAICommit": 14,
-    "shareOfPeopleUsingAI": 9.2,
-    "aiCommitsByPeople": 55,
+    "peopleWithAICommit": 15,
+    "shareOfPeopleUsingAI": 9.9,
+    "aiCommitsByPeople": 56,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 54.5,
-    "top3ShareOfAICommits": 78.2
+    "topPersonShareOfAICommits": 53.6,
+    "top3ShareOfAICommits": 76.8
   },
   "rust-lang/rust": {
-    "people2026": 1410,
-    "peopleWithAICommit": 9,
-    "shareOfPeopleUsingAI": 0.6,
-    "aiCommitsByPeople": 12,
+    "people2026": 1413,
+    "peopleWithAICommit": 17,
+    "shareOfPeopleUsingAI": 1.2,
+    "aiCommitsByPeople": 23,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 25,
-    "top3ShareOfAICommits": 50
+    "topPersonShareOfAICommits": 13,
+    "top3ShareOfAICommits": 34.8
   },
   "tokio-rs/tokio": {
-    "people2026": 184,
+    "people2026": 183,
     "peopleWithAICommit": 1,
     "shareOfPeopleUsingAI": 0.5,
     "aiCommitsByPeople": 1,
@@ -487,12 +487,12 @@
   },
   "zed-industries/zed": {
     "people2026": 1132,
-    "peopleWithAICommit": 93,
-    "shareOfPeopleUsingAI": 8.2,
-    "aiCommitsByPeople": 155,
+    "peopleWithAICommit": 102,
+    "shareOfPeopleUsingAI": 9,
+    "aiCommitsByPeople": 182,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 5.2,
-    "top3ShareOfAICommits": 14.2
+    "topPersonShareOfAICommits": 6.6,
+    "top3ShareOfAICommits": 16.5
   },
   "tauri-apps/tauri": {
     "people2026": 143,
@@ -504,22 +504,22 @@
     "top3ShareOfAICommits": 42.9
   },
   "rails/rails": {
-    "people2026": 410,
-    "peopleWithAICommit": 41,
-    "shareOfPeopleUsingAI": 10,
-    "aiCommitsByPeople": 240,
+    "people2026": 414,
+    "peopleWithAICommit": 46,
+    "shareOfPeopleUsingAI": 11.1,
+    "aiCommitsByPeople": 259,
     "aiCommitsByAgentAccounts": 1,
-    "topPersonShareOfAICommits": 27.1,
-    "top3ShareOfAICommits": 65
+    "topPersonShareOfAICommits": 28.2,
+    "top3ShareOfAICommits": 63.3
   },
   "laravel/framework": {
     "people2026": 475,
-    "peopleWithAICommit": 38,
-    "shareOfPeopleUsingAI": 8,
-    "aiCommitsByPeople": 70,
+    "peopleWithAICommit": 43,
+    "shareOfPeopleUsingAI": 9.1,
+    "aiCommitsByPeople": 98,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 24.3,
-    "top3ShareOfAICommits": 35.7
+    "topPersonShareOfAICommits": 23.5,
+    "top3ShareOfAICommits": 44.9
   },
   "spring-projects/spring-boot": {
     "people2026": 189,
@@ -534,27 +534,27 @@
     "people2026": 354,
     "peopleWithAICommit": 148,
     "shareOfPeopleUsingAI": 41.8,
-    "aiCommitsByPeople": 3520,
+    "aiCommitsByPeople": 3519,
     "aiCommitsByAgentAccounts": 43,
     "topPersonShareOfAICommits": 25.4,
-    "top3ShareOfAICommits": 38.4
+    "top3ShareOfAICommits": 38.3
   },
   "dotnet/aspnetcore": {
     "people2026": 164,
-    "peopleWithAICommit": 60,
-    "shareOfPeopleUsingAI": 36.6,
-    "aiCommitsByPeople": 661,
+    "peopleWithAICommit": 61,
+    "shareOfPeopleUsingAI": 37.2,
+    "aiCommitsByPeople": 663,
     "aiCommitsByAgentAccounts": 205,
-    "topPersonShareOfAICommits": 24.1,
-    "top3ShareOfAICommits": 46
+    "topPersonShareOfAICommits": 24,
+    "top3ShareOfAICommits": 45.9
   },
   "ggml-org/llama.cpp": {
-    "people2026": 1038,
-    "peopleWithAICommit": 29,
-    "shareOfPeopleUsingAI": 2.8,
-    "aiCommitsByPeople": 37,
+    "people2026": 1036,
+    "peopleWithAICommit": 182,
+    "shareOfPeopleUsingAI": 17.6,
+    "aiCommitsByPeople": 611,
     "aiCommitsByAgentAccounts": 0,
-    "topPersonShareOfAICommits": 8.1,
-    "top3ShareOfAICommits": 18.9
+    "topPersonShareOfAICommits": 27.7,
+    "top3ShareOfAICommits": 50.6
   }
 }

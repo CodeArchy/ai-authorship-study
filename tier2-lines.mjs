@@ -24,6 +24,8 @@ const { discover, parseBlame } = await import(path.join(pkgs, 'platform-node/dis
 const run = promisify(execFile);
 
 const SINCE = '2025-01-01';
+// Measure each repository at its last commit before this (override with STUDY_UNTIL), as Tier 1's window ends there.
+const UNTIL = process.env.STUDY_UNTIL ?? '2026-11-27T00:00:00Z';
 const DEFAULT = ['pandas-dev/pandas', 'n8n-io/n8n', 'BerriAI/litellm', 'storybookjs/storybook', 'microsoft/vscode', 'home-assistant/core', 'grafana/grafana', 'denoland/deno', 'prisma/prisma', 'oven-sh/bun', 'rails/rails', 'python/cpython', 'vercel/next.js', 'facebook/react'];
 const clones = path.resolve(process.argv[2] ?? 'clones-full');
 const repos = process.argv.slice(3).length ? process.argv.slice(3) : DEFAULT;
@@ -39,6 +41,8 @@ async function measure(repo) {
     fs.rmSync(dir, { recursive: true, force: true });
     // Git LFS objects are binary assets, never source: skip them (and work without git-lfs installed).
     await run('git', ['-c', 'filter.lfs.smudge=', '-c', 'filter.lfs.process=', '-c', 'filter.lfs.required=false', 'clone', '--quiet', '--single-branch', '--no-tags', `--shallow-since=${SINCE}`, `https://github.com/${repo}.git`, dir], { maxBuffer: 1 << 26, timeout: 60 * 60_000 });
+    const at = (await run('git', ['-C', dir, 'rev-list', '-1', `--before=${UNTIL}`, 'HEAD'])).stdout.trim();
+    await run('git', ['-c', 'filter.lfs.smudge=', '-c', 'filter.lfs.process=', '-c', 'filter.lfs.required=false', '-C', dir, 'checkout', '--quiet', at]);
     const head = (await run('git', ['-C', dir, 'log', '-1', '--format=%H %cI'])).stdout.trim();
     // A repository whose whole history is newer than SINCE clones in full, with no shallow file.
     const shallowFile = path.join(dir, '.git/shallow');

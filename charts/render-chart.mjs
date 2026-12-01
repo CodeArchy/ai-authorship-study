@@ -62,7 +62,7 @@ h1{font-size:${46 * s}px;font-weight:750;letter-spacing:-.03em;line-height:1.1} 
 <div class="sub">62 popular open-source repositories, share of all commits per quarter</div>
 <div class="legend"><span><span class="sw"></span>All 62 repositories (pooled)</span><span><span class="ln"></span>Median repository</span></div>
 ${svg(W - 128 * s, H * (W > H ? 0.56 : 0.6), [70 * s, 96 * s, 40 * s, 80 * s])}
-<div class="foot"><b>Lower bound:</b> counts only what tools record in git (Co-authored-by trailers, coding-agent bot authors, tool markers). 2023: none. *Q4 2026 to 26 Nov.<br>Measured with CodeArchy's open-source authorship engine · codearchy.com</div>
+<div class="foot"><b>Lower bound:</b> counts only what git records (Co-authored-by and Assisted-by trailers, agent bot accounts, tool markers, session links). 2023: 2 commits. *Q4 2026 to 26 Nov.<br>Measured with CodeArchy's open-source authorship engine · codearchy.com</div>
 </body>`;
 
 const browser = await chromium.launch();

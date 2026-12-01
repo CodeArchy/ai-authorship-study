@@ -4,11 +4,13 @@ Commits carrying evidence of an AI coding tool, in 62 popular open-source reposi
 
 ![Commits with evidence of an AI coding tool, per quarter](charts/trend.png)
 
-- AI-attributed commits went from **0.01% in 2024-Q4** to **25.7% of all commits in 2026-Q4** (all 62 repositories pooled).
-- The **median** repository is at **4.6%**. A few very active projects with heavy agent use pull the pooled number up.
-- **Claude Code (45%)** and **GitHub Copilot (37%)** account for over 80% of AI-attributed commits in 2026.
-- In 13 of the 37 repositories with 50 or more AI-attributed commits in 2026, **one person made over half** of them.
-- For 15 repositories, a median **9.8%** of today's lines were last changed in an AI-attributed commit.
+- AI-attributed commits went from **0.01% in 2024-Q4** to **28.7% of all commits in 2026-Q4** (all 62 repositories pooled).
+- The **median** repository is at **10.2%**. A few very active projects with heavy agent use pull the pooled number up.
+- **Claude Code (41%)** and **GitHub Copilot (32%)** account for almost three quarters of AI-attributed commits in 2026.
+- In 13 of the 41 repositories with 50 or more AI-attributed commits in 2026, **one person made over half** of them.
+- For 15 repositories, Tier 2 (today's lines last changed in an AI-attributed commit) is being re-run with the corrected classifier.
+- The classifier was **validated by hand** (precision 400/400 on a random sample, ≈99% recall of structured traces), and
+  the validation changed the numbers. See [REPORT.md](REPORT.md#validation-and-corrections).
 
 The full write-up, with every table and its caveats, is [REPORT.md](REPORT.md).
 
@@ -16,11 +18,13 @@ The full write-up, with every table and its caveats, is [REPORT.md](REPORT.md).
 
 Nothing here guesses from code style. A commit counts only if git records an AI tool:
 
-- a `Co-authored-by:` trailer naming the tool (Claude Code, Copilot, Cursor, Codex, Gemini, Devin, …);
-- a coding agent's bot account as the author (Copilot's coding agent, Devin, Jules, …);
-- a marker the tool adds ("Generated with Claude Code", Aider's `aider:` prefix).
+- a `Co-authored-by:` trailer naming the tool (Claude Code, Copilot, Cursor, Codex, Gemini, Devin, Mastra Code, OpenCode, Amp, …);
+- a coding agent's bot account as the author (Copilot's coding agent, Devin, Jules, Factory, Open SWE, …);
+- an `Assisted-by:`, `Made-with:` or `AI-assisted:` trailer naming a tool or a model (Node.js and the Linux kernel ask for `Assisted-by:`);
+- a marker the tool adds ("Generated with Claude Code", Aider's `aider:` prefix) or a link to an agent session.
 
-Autocomplete, chat copy-paste, tools that add no trailer, and squash-merges that drop trailers are all invisible.
+Autocomplete, chat copy-paste, tools that add no trailer, AI help mentioned only in prose, and squash-merges that drop
+trailers are all invisible.
 **0% means "no evidence in the history", not "no AI".**
 
 ## What's here
@@ -29,7 +33,7 @@ Autocomplete, chat copy-paste, tools that add no trailer, and squash-merges that
 |---|---|
 | [REPORT.md](REPORT.md) | Method, findings, what not to claim, known gaps, corrections |
 | [repos.mjs](repos.mjs) | The 62 repositories |
-| [classify.mjs](classify.mjs) | The commit classifier: CodeArchy's `classifyCommit`, plus the one correction described in REPORT.md |
+| [classify.mjs](classify.mjs) | Loads the commit classifier: CodeArchy's `classifyCommit` |
 | [tier1-commits.mjs](tier1-commits.mjs) | Tier 1: every non-merge commit on the default branch since 2023-01-01, per quarter and tool |
 | [aggregate.mjs](aggregate.mjs) | Summaries of Tier 1: the trend, the per-repository table |
 | [concentration.mjs](concentration.mjs) | How many people use AI tools, and how concentrated it is (counts only) |
@@ -48,9 +52,10 @@ commits show the tool's own co-author line (for example `Co-authored-by: Copilot
 You need Node.js 22.18 or newer, pnpm, git, and a few GB of disk for the clones. Tier 1 clones commits only (`--filter=tree:0`).
 
 ```bash
-# 1. CodeArchy, whose classifier this uses, built, next to this repository
-git clone --branch v2.2.0 https://github.com/CodeArchy/codearchy.git
-(cd codearchy && pnpm install && pnpm build)
+# 1. CodeArchy, whose classifier this uses, built, next to this repository.
+#    It needs PR #102 (until it's released, check out that branch: fix/authorship-vendor-staff).
+git clone https://github.com/CodeArchy/codearchy.git
+(cd codearchy && git checkout fix/authorship-vendor-staff && pnpm install && pnpm build)
 
 # 2. This repository
 git clone https://github.com/CodeArchy/ai-authorship-study.git
@@ -64,16 +69,17 @@ node tier2-lines.mjs ../clones-full       # Tier 2 (full clones since 2025, one 
 ```
 
 `tier1-commits.mjs` and `tier2-lines.mjs` keep what's already in `results/` and only measure repositories that are missing,
-so move `results/` aside for a fresh run. A fresh run includes history after 26 November 2026, so the latest quarter will
-differ. To compare with the original classifier, set `STUDY_NO_CORRECTION=1`.
+so move `results/` aside for a fresh run. Every script stops at the same cutoff, commits dated before 27 November 2026;
+set `STUDY_UNTIL` (an ISO date) to move it. A commit dated before the cutoff can still reach a default branch later, so a
+later clone can add a few commits to past quarters.
 
 ## Corrections
 
 If you maintain one of these projects and think a number is wrong, please [open an issue](https://github.com/CodeArchy/ai-authorship-study/issues).
-Corrections are listed at the end of [REPORT.md](REPORT.md). The first one (2026-12-01) removed 188 commits where a tool
-vendor's own staff had been counted as the tool. The same fix is going into CodeArchy itself
-([#102](https://github.com/CodeArchy/codearchy/pull/102)). With a CodeArchy version that has it, `classify.mjs`'s
-correction changes nothing.
+The validation and every correction are at the end of [REPORT.md](REPORT.md#validation-and-corrections). In short: the
+classifier as first released counted tool vendors' own staff as their tools (188 commits) and missed conventions such as
+`Assisted-by:` (≈7,000 commits). Both are fixed in CodeArchy ([#102](https://github.com/CodeArchy/codearchy/pull/102)),
+and these results use the fix.
 
 ## Cite
 

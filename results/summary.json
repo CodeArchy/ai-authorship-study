@@ -1,20 +1,33 @@
 {
-  "generatedAt": "2026-12-01T17:58:18.914Z",
+  "generatedAt": "2026-12-01T19:22:18.910Z",
   "totals": {
     "repos": 62,
-    "commits": 859705,
-    "aiCommits": 49195,
-    "maintenanceBotCommits": 29247,
+    "commits": 860042,
+    "aiCommits": 56723,
+    "maintenanceBotCommits": 29249,
     "agents": {
-      "claude-code": 21817,
-      "copilot": 18768,
-      "devin": 5589,
-      "cursor": 1829,
-      "codex": 544,
-      "gemini-cli": 448,
-      "cline": 148,
+      "claude-code": 22434,
+      "copilot": 18782,
+      "devin": 5575,
+      "mastra-code": 3704,
+      "cursor": 2256,
+      "codex": 968,
+      "greptile": 496,
+      "gemini-cli": 451,
+      "opencode": 309,
+      "cubic": 250,
+      "coderabbit": 244,
+      "continue": 223,
+      "unknown-ai": 219,
+      "pi": 165,
+      "factory": 163,
+      "cline": 142,
+      "ellipsis": 110,
+      "open-swe": 104,
+      "amp": 61,
       "jules": 26,
       "openhands": 22,
+      "codeflash": 15,
       "aider": 4
     }
   },
@@ -22,7 +35,7 @@
     {
       "quarter": "2023-Q1",
       "repos": 50,
-      "commits": 41020,
+      "commits": 41047,
       "aiCommits": 0,
       "pooledShare": 0,
       "medianRepoShare": 0,
@@ -75,21 +88,25 @@
       "quarter": "2024-Q2",
       "repos": 56,
       "commits": 47847,
-      "aiCommits": 0,
-      "pooledShare": 0,
+      "aiCommits": 5,
+      "pooledShare": 0.01,
       "medianRepoShare": 0,
-      "reposWithAnyAI": 0,
-      "agents": {}
+      "reposWithAnyAI": 1,
+      "agents": {
+        "codeflash": 5
+      }
     },
     {
       "quarter": "2024-Q3",
       "repos": 59,
       "commits": 50346,
-      "aiCommits": 2,
-      "pooledShare": 0,
+      "aiCommits": 10,
+      "pooledShare": 0.02,
       "medianRepoShare": 0,
-      "reposWithAnyAI": 2,
+      "reposWithAnyAI": 4,
       "agents": {
+        "greptile": 1,
+        "codeflash": 7,
         "devin": 1,
         "copilot": 1
       }
@@ -111,12 +128,15 @@
       "quarter": "2025-Q1",
       "repos": 59,
       "commits": 49600,
-      "aiCommits": 19,
-      "pooledShare": 0.04,
+      "aiCommits": 56,
+      "pooledShare": 0.11,
       "medianRepoShare": 0,
-      "reposWithAnyAI": 10,
+      "reposWithAnyAI": 12,
       "agents": {
         "copilot": 17,
+        "greptile": 11,
+        "ellipsis": 24,
+        "codeflash": 2,
         "openhands": 2
       }
     },
@@ -124,17 +144,20 @@
       "quarter": "2025-Q2",
       "repos": 60,
       "commits": 49469,
-      "aiCommits": 293,
-      "pooledShare": 0.59,
+      "aiCommits": 401,
+      "pooledShare": 0.81,
       "medianRepoShare": 0,
-      "reposWithAnyAI": 21,
+      "reposWithAnyAI": 22,
       "agents": {
-        "copilot": 160,
+        "copilot": 159,
         "devin": 2,
         "claude-code": 19,
+        "cubic": 11,
         "cursor": 12,
+        "greptile": 68,
         "jules": 2,
-        "cline": 95,
+        "cline": 89,
+        "ellipsis": 36,
         "openhands": 3
       }
     },
@@ -142,112 +165,166 @@
       "quarter": "2025-Q3",
       "repos": 60,
       "commits": 54658,
-      "aiCommits": 984,
-      "pooledShare": 1.8,
-      "medianRepoShare": 0,
-      "reposWithAnyAI": 29,
+      "aiCommits": 1260,
+      "pooledShare": 2.31,
+      "medianRepoShare": 0.08,
+      "reposWithAnyAI": 30,
       "agents": {
-        "copilot": 482,
-        "claude-code": 316,
+        "copilot": 481,
         "devin": 2,
+        "claude-code": 316,
         "cursor": 23,
+        "cubic": 69,
+        "codex": 37,
+        "coderabbit": 18,
+        "greptile": 99,
         "gemini-cli": 123,
         "jules": 12,
-        "codex": 3,
+        "ellipsis": 27,
         "cline": 12,
+        "continue": 27,
+        "open-swe": 2,
         "aider": 2,
-        "openhands": 9
+        "openhands": 9,
+        "codeflash": 1
       }
     },
     {
       "quarter": "2025-Q4",
       "repos": 61,
       "commits": 53798,
-      "aiCommits": 1529,
-      "pooledShare": 2.84,
-      "medianRepoShare": 0.61,
+      "aiCommits": 1929,
+      "pooledShare": 3.59,
+      "medianRepoShare": 0.68,
       "reposWithAnyAI": 40,
       "agents": {
-        "copilot": 952,
-        "claude-code": 447,
+        "copilot": 951,
         "cursor": 34,
+        "claude-code": 446,
+        "coderabbit": 65,
+        "cubic": 49,
+        "greptile": 42,
+        "amp": 1,
+        "codex": 47,
         "gemini-cli": 86,
         "jules": 9,
-        "openhands": 1
+        "ellipsis": 19,
+        "continue": 169,
+        "openhands": 1,
+        "factory": 9,
+        "unknown-ai": 1
       }
     },
     {
       "quarter": "2026-Q1",
       "repos": 62,
-      "commits": 66535,
-      "aiCommits": 6138,
-      "pooledShare": 9.23,
-      "medianRepoShare": 2.66,
+      "commits": 66548,
+      "aiCommits": 7113,
+      "pooledShare": 10.69,
+      "medianRepoShare": 3.71,
       "reposWithAnyAI": 54,
       "agents": {
         "copilot": 2254,
-        "claude-code": 3389,
-        "cursor": 182,
+        "claude-code": 3386,
+        "cursor": 439,
+        "coderabbit": 66,
+        "cubic": 37,
+        "opencode": 4,
+        "mastra-code": 395,
+        "codex": 164,
         "gemini-cli": 125,
         "jules": 3,
-        "codex": 177,
+        "greptile": 187,
         "cline": 3,
-        "openhands": 5
+        "ellipsis": 4,
+        "continue": 27,
+        "openhands": 5,
+        "amp": 12,
+        "factory": 2
       }
     },
     {
       "quarter": "2026-Q2",
       "repos": 61,
-      "commits": 67697,
-      "aiCommits": 8547,
-      "pooledShare": 12.63,
-      "medianRepoShare": 4.81,
-      "reposWithAnyAI": 52,
+      "commits": 67705,
+      "aiCommits": 9723,
+      "pooledShare": 14.36,
+      "medianRepoShare": 5.36,
+      "reposWithAnyAI": 54,
       "agents": {
-        "claude-code": 3705,
+        "claude-code": 3725,
         "copilot": 3709,
-        "codex": 298,
-        "cursor": 567,
+        "cursor": 728,
+        "opencode": 45,
+        "codex": 301,
+        "coderabbit": 48,
+        "unknown-ai": 58,
+        "cubic": 31,
+        "greptile": 50,
+        "mastra-code": 719,
+        "devin": 192,
+        "factory": 1,
         "gemini-cli": 61,
-        "devin": 202,
         "cline": 4,
-        "openhands": 1
+        "open-swe": 21,
+        "openhands": 1,
+        "pi": 29
       }
     },
     {
       "quarter": "2026-Q3",
       "repos": 60,
-      "commits": 80720,
-      "aiCommits": 14816,
-      "pooledShare": 18.35,
-      "medianRepoShare": 4.85,
-      "reposWithAnyAI": 54,
+      "commits": 80737,
+      "aiCommits": 17289,
+      "pooledShare": 21.41,
+      "medianRepoShare": 8.6,
+      "reposWithAnyAI": 55,
       "agents": {
-        "codex": 55,
-        "claude-code": 5500,
-        "cursor": 707,
-        "copilot": 5320,
-        "devin": 3172,
-        "gemini-cli": 31,
-        "cline": 31
+        "codex": 219,
+        "claude-code": 5703,
+        "cursor": 711,
+        "amp": 8,
+        "copilot": 5328,
+        "opencode": 155,
+        "coderabbit": 33,
+        "cubic": 30,
+        "devin": 3168,
+        "greptile": 27,
+        "unknown-ai": 61,
+        "factory": 50,
+        "pi": 84,
+        "gemini-cli": 32,
+        "mastra-code": 1597,
+        "cline": 31,
+        "open-swe": 52
       }
     },
     {
       "quarter": "2026-Q4",
       "repos": 60,
-      "commits": 65694,
-      "aiCommits": 16855,
-      "pooledShare": 25.66,
-      "medianRepoShare": 4.58,
-      "reposWithAnyAI": 48,
+      "commits": 65966,
+      "aiCommits": 18925,
+      "pooledShare": 28.69,
+      "medianRepoShare": 10.23,
+      "reposWithAnyAI": 50,
       "agents": {
-        "claude-code": 8438,
-        "copilot": 5869,
-        "cursor": 303,
-        "codex": 11,
+        "claude-code": 8836,
+        "copilot": 5878,
+        "cursor": 308,
+        "opencode": 105,
+        "codex": 200,
+        "coderabbit": 14,
+        "factory": 101,
+        "cubic": 23,
+        "pi": 52,
+        "unknown-ai": 99,
         "devin": 2208,
-        "gemini-cli": 22,
+        "greptile": 11,
+        "amp": 40,
+        "mastra-code": 993,
+        "gemini-cli": 24,
         "cline": 3,
+        "open-swe": 29,
         "openhands": 1
       }
     }
@@ -271,51 +348,59 @@
     },
     {
       "repo": "microsoft/vscode",
-      "commits2026": 23931,
-      "ai2026": 10994,
-      "share2026": 45.9,
+      "commits2026": 23938,
+      "ai2026": 11001,
+      "share2026": 46,
       "sinceShare": 19.8,
-      "topAgents": "copilot 10910, claude-code 77, cursor 7"
+      "topAgents": "copilot 10916, claude-code 77, cursor 7"
     },
     {
-      "repo": "dotnet/aspnetcore",
-      "commits2026": 1730,
-      "ai2026": 682,
-      "share2026": 39.4,
-      "sinceShare": 11.9,
-      "topAgents": "copilot 679, claude-code 3"
+      "repo": "mastra-ai/mastra",
+      "commits2026": 12156,
+      "ai2026": 4922,
+      "share2026": 40.5,
+      "sinceShare": 23.5,
+      "topAgents": "mastra-code 3704, claude-code 812, devin 305"
     },
     {
       "repo": "n8n-io/n8n",
-      "commits2026": 11107,
-      "ai2026": 4268,
-      "share2026": 38.4,
-      "sinceShare": 21.2,
-      "topAgents": "claude-code 3842, cursor 416, copilot 5"
+      "commits2026": 11109,
+      "ai2026": 4375,
+      "share2026": 39.4,
+      "sinceShare": 22,
+      "topAgents": "claude-code 3837, cursor 415, cubic 111"
     },
     {
-      "repo": "BerriAI/litellm",
-      "commits2026": 22231,
-      "ai2026": 7070,
-      "share2026": 31.8,
-      "sinceShare": 15,
-      "topAgents": "devin 5261, claude-code 1414, cursor 341"
+      "repo": "dotnet/aspnetcore",
+      "commits2026": 1742,
+      "ai2026": 684,
+      "share2026": 39.3,
+      "sinceShare": 12,
+      "topAgents": "copilot 679, claude-code 4, unknown-ai 1"
     },
     {
       "repo": "continuedev/continue",
       "commits2026": 526,
-      "ai2026": 154,
-      "share2026": 29.3,
-      "sinceShare": 1.4,
-      "topAgents": "claude-code 143, cursor 10, openhands 1"
+      "ai2026": 192,
+      "share2026": 36.5,
+      "sinceShare": 3.3,
+      "topAgents": "claude-code 143, continue 27, cursor 10"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "commits2026": 22233,
+      "ai2026": 7615,
+      "share2026": 34.3,
+      "sinceShare": 16.1,
+      "topAgents": "devin 5258, claude-code 1489, cursor 583"
     },
     {
       "repo": "storybookjs/storybook",
-      "commits2026": 10491,
-      "ai2026": 3059,
-      "share2026": 29.2,
-      "sinceShare": 10.2,
-      "topAgents": "claude-code 2515, copilot 273, cursor 260"
+      "commits2026": 10623,
+      "ai2026": 3198,
+      "share2026": 30.1,
+      "sinceShare": 10.8,
+      "topAgents": "claude-code 2613, copilot 273, cursor 273"
     },
     {
       "repo": "gohugoio/hugo",
@@ -328,106 +413,130 @@
     {
       "repo": "microsoft/TypeScript",
       "commits2026": 1740,
-      "ai2026": 407,
+      "ai2026": 408,
       "share2026": 23.4,
       "sinceShare": 8.9,
-      "topAgents": "copilot 397, claude-code 8, cursor 1"
+      "topAgents": "copilot 397, claude-code 9, cursor 1"
+    },
+    {
+      "repo": "vitest-dev/vitest",
+      "commits2026": 1107,
+      "ai2026": 258,
+      "share2026": 23.3,
+      "sinceShare": 6.8,
+      "topAgents": "claude-code 122, codex 67, opencode 53"
     },
     {
       "repo": "home-assistant/core",
       "commits2026": 22430,
-      "ai2026": 5033,
+      "ai2026": 5034,
       "share2026": 22.4,
       "sinceShare": 7.9,
       "topAgents": "claude-code 3927, copilot 1063, cursor 35"
     },
     {
-      "repo": "vitest-dev/vitest",
-      "commits2026": 1107,
-      "ai2026": 209,
-      "share2026": 18.9,
-      "sinceShare": 5.6,
-      "topAgents": "claude-code 122, codex 71, copilot 15"
+      "repo": "nodejs/node",
+      "commits2026": 3918,
+      "ai2026": 850,
+      "share2026": 21.7,
+      "sinceShare": 7.4,
+      "topAgents": "codex 268, opencode 235, claude-code 174"
     },
     {
       "repo": "denoland/deno",
       "commits2026": 2689,
-      "ai2026": 419,
+      "ai2026": 420,
       "share2026": 15.6,
       "sinceShare": 4.8,
-      "topAgents": "claude-code 401, copilot 13, cursor 3"
+      "topAgents": "claude-code 402, copilot 13, cursor 3"
     },
     {
       "repo": "grafana/grafana",
       "commits2026": 11995,
-      "ai2026": 1609,
-      "share2026": 13.4,
-      "sinceShare": 4.7,
-      "topAgents": "claude-code 1236, cursor 343, copilot 30"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "commits2026": 3501,
-      "ai2026": 416,
-      "share2026": 11.9,
-      "sinceShare": 3.2,
-      "topAgents": "claude-code 397, cursor 9, copilot 6"
+      "ai2026": 1753,
+      "share2026": 14.6,
+      "sinceShare": 5.1,
+      "topAgents": "claude-code 1237, cursor 485, copilot 30"
     },
     {
       "repo": "caddyserver/caddy",
       "commits2026": 464,
-      "ai2026": 55,
-      "share2026": 11.9,
-      "sinceShare": 4.2,
-      "topAgents": "copilot 33, claude-code 22"
+      "ai2026": 56,
+      "share2026": 12.1,
+      "sinceShare": 4.3,
+      "topAgents": "copilot 33, claude-code 22, amp 1"
     },
     {
       "repo": "supabase/supabase",
       "commits2026": 6229,
-      "ai2026": 713,
-      "share2026": 11.4,
-      "sinceShare": 3.3,
-      "topAgents": "claude-code 613, cursor 59, copilot 40"
+      "ai2026": 750,
+      "share2026": 12,
+      "sinceShare": 3.5,
+      "topAgents": "claude-code 617, cursor 59, copilot 38"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "commits2026": 3501,
+      "ai2026": 420,
+      "share2026": 12,
+      "sinceShare": 3.2,
+      "topAgents": "claude-code 401, cursor 9, copilot 6"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "commits2026": 5207,
+      "ai2026": 611,
+      "share2026": 11.7,
+      "sinceShare": 4.8,
+      "topAgents": "claude-code 273, pi 144, codex 86"
     },
     {
       "repo": "oven-sh/bun",
       "commits2026": 4579,
-      "ai2026": 500,
-      "share2026": 10.9,
-      "sinceShare": 6.5,
-      "topAgents": "claude-code 500"
+      "ai2026": 504,
+      "share2026": 11,
+      "sinceShare": 6.6,
+      "topAgents": "claude-code 502, codex 1, coderabbit 1"
     },
     {
       "repo": "prisma/prisma",
       "commits2026": 7206,
-      "ai2026": 761,
-      "share2026": 10.6,
-      "sinceShare": 9,
-      "topAgents": "claude-code 737, cursor 24"
+      "ai2026": 784,
+      "share2026": 10.9,
+      "sinceShare": 9.2,
+      "topAgents": "claude-code 758, cursor 24, coderabbit 2"
     },
     {
-      "repo": "mastra-ai/mastra",
-      "commits2026": 12154,
-      "ai2026": 1219,
+      "repo": "rails/rails",
+      "commits2026": 2613,
+      "ai2026": 260,
       "share2026": 10,
-      "sinceShare": 5.9,
-      "topAgents": "claude-code 824, devin 319, cursor 32"
+      "sinceShare": 2.9,
+      "topAgents": "claude-code 253, cursor 3, copilot 2"
     },
     {
       "repo": "python/cpython",
       "commits2026": 4800,
-      "ai2026": 451,
-      "share2026": 9.4,
+      "ai2026": 454,
+      "share2026": 9.5,
       "sinceShare": 2.4,
-      "topAgents": "claude-code 449, copilot 2"
+      "topAgents": "claude-code 451, copilot 2, codex 1"
     },
     {
-      "repo": "rails/rails",
-      "commits2026": 2589,
-      "ai2026": 241,
-      "share2026": 9.3,
-      "sinceShare": 2.7,
-      "topAgents": "claude-code 238, copilot 2, cursor 1"
+      "repo": "withastro/astro",
+      "commits2026": 1984,
+      "ai2026": 183,
+      "share2026": 9.2,
+      "sinceShare": 2.3,
+      "topAgents": "factory 150, claude-code 23, copilot 7"
+    },
+    {
+      "repo": "biomejs/biome",
+      "commits2026": 2419,
+      "ai2026": 216,
+      "share2026": 8.9,
+      "sinceShare": 3.7,
+      "topAgents": "claude-code 166, coderabbit 42, copilot 5"
     },
     {
       "repo": "mui/material-ui",
@@ -440,10 +549,18 @@
     {
       "repo": "facebook/react",
       "commits2026": 559,
-      "ai2026": 48,
-      "share2026": 8.6,
+      "ai2026": 49,
+      "share2026": 8.8,
       "sinceShare": 0.8,
       "topAgents": "claude-code 44, cursor 3, codex 1"
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "commits2026": 1550,
+      "ai2026": 132,
+      "share2026": 8.5,
+      "sinceShare": 1,
+      "topAgents": "open-swe 102, claude-code 27, copilot 3"
     },
     {
       "repo": "expressjs/express",
@@ -462,60 +579,52 @@
       "topAgents": "gemini-cli 237, jules 2"
     },
     {
-      "repo": "biomejs/biome",
-      "commits2026": 2419,
-      "ai2026": 174,
-      "share2026": 7.2,
-      "sinceShare": 2.5,
-      "topAgents": "claude-code 166, copilot 5, codex 3"
+      "repo": "tailwindlabs/tailwindcss",
+      "commits2026": 343,
+      "ai2026": 26,
+      "share2026": 7.6,
+      "sinceShare": 1.6,
+      "topAgents": "claude-code 20, greptile 5, codex 1"
     },
     {
       "repo": "vercel/ai",
       "commits2026": 3844,
-      "ai2026": 267,
-      "share2026": 6.9,
-      "sinceShare": 3.2,
+      "ai2026": 268,
+      "share2026": 7,
+      "sinceShare": 3.3,
       "topAgents": "claude-code 212, cursor 49, copilot 5"
-    },
-    {
-      "repo": "vercel/next.js",
-      "commits2026": 4937,
-      "ai2026": 308,
-      "share2026": 6.2,
-      "sinceShare": 1.4,
-      "topAgents": "claude-code 255, cursor 49, copilot 4"
-    },
-    {
-      "repo": "shadcn-ui/ui",
-      "commits2026": 968,
-      "ai2026": 59,
-      "share2026": 6.1,
-      "sinceShare": 3.1,
-      "topAgents": "claude-code 35, cursor 15, copilot 8"
-    },
-    {
-      "repo": "tailwindlabs/tailwindcss",
-      "commits2026": 343,
-      "ai2026": 21,
-      "share2026": 6.1,
-      "sinceShare": 1.3,
-      "topAgents": "claude-code 20, codex 1"
-    },
-    {
-      "repo": "astral-sh/uv",
-      "commits2026": 2723,
-      "ai2026": 151,
-      "share2026": 5.5,
-      "sinceShare": 1.6,
-      "topAgents": "claude-code 141, codex 10"
     },
     {
       "repo": "cline/cline",
       "commits2026": 3328,
-      "ai2026": 179,
-      "share2026": 5.4,
-      "sinceShare": 4.2,
-      "topAgents": "claude-code 72, cursor 49, cline 41"
+      "ai2026": 226,
+      "share2026": 6.8,
+      "sinceShare": 6.1,
+      "topAgents": "claude-code 72, cursor 57, cline 41"
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "commits2026": 968,
+      "ai2026": 63,
+      "share2026": 6.5,
+      "sinceShare": 3.3,
+      "topAgents": "claude-code 36, cursor 18, copilot 8"
+    },
+    {
+      "repo": "vercel/next.js",
+      "commits2026": 4937,
+      "ai2026": 310,
+      "share2026": 6.3,
+      "sinceShare": 1.5,
+      "topAgents": "claude-code 257, cursor 49, copilot 4"
+    },
+    {
+      "repo": "astral-sh/uv",
+      "commits2026": 2723,
+      "ai2026": 154,
+      "share2026": 5.7,
+      "sinceShare": 1.6,
+      "topAgents": "claude-code 141, codex 10, unknown-ai 3"
     },
     {
       "repo": "excalidraw/excalidraw",
@@ -528,10 +637,18 @@
     {
       "repo": "run-llama/llama_index",
       "commits2026": 528,
-      "ai2026": 22,
-      "share2026": 4.2,
+      "ai2026": 23,
+      "share2026": 4.4,
       "sinceShare": 0.3,
-      "topAgents": "claude-code 20, copilot 1, cursor 1"
+      "topAgents": "claude-code 20, cursor 2, copilot 1"
+    },
+    {
+      "repo": "laravel/framework",
+      "commits2026": 2342,
+      "ai2026": 98,
+      "share2026": 4.2,
+      "sinceShare": 1.3,
+      "topAgents": "claude-code 68, amp 27, copilot 3"
     },
     {
       "repo": "nestjs/nest",
@@ -550,6 +667,14 @@
       "topAgents": "claude-code 19, copilot 8, codex 1"
     },
     {
+      "repo": "sveltejs/svelte",
+      "commits2026": 668,
+      "ai2026": 26,
+      "share2026": 3.9,
+      "sinceShare": 0.7,
+      "topAgents": "claude-code 19, copilot 4, codex 2"
+    },
+    {
       "repo": "vitejs/vite",
       "commits2026": 1013,
       "ai2026": 39,
@@ -558,28 +683,20 @@
       "topAgents": "copilot 17, claude-code 16, codex 5"
     },
     {
-      "repo": "sveltejs/svelte",
-      "commits2026": 668,
-      "ai2026": 25,
-      "share2026": 3.7,
-      "sinceShare": 0.6,
-      "topAgents": "claude-code 19, copilot 4, codex 2"
-    },
-    {
       "repo": "openai/codex",
       "commits2026": 11668,
-      "ai2026": 353,
-      "share2026": 3,
-      "sinceShare": 2.6,
-      "topAgents": "codex 348, claude-code 5"
+      "ai2026": 370,
+      "share2026": 3.2,
+      "sinceShare": 3.2,
+      "topAgents": "codex 365, claude-code 5"
     },
     {
-      "repo": "laravel/framework",
-      "commits2026": 2336,
-      "ai2026": 70,
-      "share2026": 3,
-      "sinceShare": 0.9,
-      "topAgents": "claude-code 67, copilot 3"
+      "repo": "zed-industries/zed",
+      "commits2026": 7144,
+      "ai2026": 182,
+      "share2026": 2.5,
+      "sinceShare": 0.6,
+      "topAgents": "claude-code 143, amp 25, copilot 7"
     },
     {
       "repo": "tauri-apps/tauri",
@@ -598,28 +715,12 @@
       "topAgents": "copilot 52, claude-code 10, cursor 2"
     },
     {
-      "repo": "zed-industries/zed",
-      "commits2026": 7144,
-      "ai2026": 155,
-      "share2026": 2.2,
-      "sinceShare": 0.5,
-      "topAgents": "claude-code 144, copilot 7, cursor 3"
-    },
-    {
-      "repo": "langchain-ai/langchain",
-      "commits2026": 1550,
-      "ai2026": 30,
-      "share2026": 1.9,
-      "sinceShare": 0.3,
-      "topAgents": "claude-code 27, copilot 3"
-    },
-    {
       "repo": "open-webui/open-webui",
       "commits2026": 6480,
-      "ai2026": 123,
+      "ai2026": 124,
       "share2026": 1.9,
-      "sinceShare": 0.8,
-      "topAgents": "claude-code 120, copilot 2, cursor 1"
+      "sinceShare": 0.9,
+      "topAgents": "claude-code 120, copilot 2, cursor 2"
     },
     {
       "repo": "astral-sh/ruff",
@@ -630,36 +731,20 @@
       "topAgents": "claude-code 66, codex 10"
     },
     {
-      "repo": "withastro/astro",
-      "commits2026": 1984,
-      "ai2026": 31,
-      "share2026": 1.6,
-      "sinceShare": 0.4,
-      "topAgents": "claude-code 23, copilot 7, cursor 1"
-    },
-    {
       "repo": "pydantic/pydantic",
       "commits2026": 549,
       "ai2026": 4,
       "share2026": 0.7,
-      "sinceShare": 0.1,
+      "sinceShare": 0.5,
       "topAgents": "claude-code 3, copilot 1"
     },
     {
-      "repo": "ggml-org/llama.cpp",
-      "commits2026": 5206,
-      "ai2026": 37,
-      "share2026": 0.7,
-      "sinceShare": 0.3,
-      "topAgents": "claude-code 31, copilot 6"
-    },
-    {
-      "repo": "nodejs/node",
-      "commits2026": 3918,
-      "ai2026": 18,
+      "repo": "golang/go",
+      "commits2026": 4079,
+      "ai2026": 21,
       "share2026": 0.5,
-      "sinceShare": 0.2,
-      "topAgents": "claude-code 15, cursor 2, codex 1"
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 11, unknown-ai 6, copilot 4"
     },
     {
       "repo": "ollama/ollama",
@@ -670,20 +755,20 @@
       "topAgents": "claude-code 3, codex 1, copilot 1"
     },
     {
-      "repo": "golang/go",
-      "commits2026": 4079,
-      "ai2026": 15,
-      "share2026": 0.4,
-      "sinceShare": 0.1,
-      "topAgents": "claude-code 11, copilot 4"
-    },
-    {
       "repo": "fastapi/fastapi",
       "commits2026": 975,
       "ai2026": 3,
       "share2026": 0.3,
       "sinceShare": 0.1,
       "topAgents": "cursor 1, claude-code 1, copilot 1"
+    },
+    {
+      "repo": "kubernetes/kubernetes",
+      "commits2026": 6044,
+      "ai2026": 11,
+      "share2026": 0.2,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 7, cursor 3, unknown-ai 1"
     },
     {
       "repo": "hashicorp/terraform",
@@ -702,32 +787,24 @@
       "topAgents": "claude-code 1"
     },
     {
-      "repo": "kubernetes/kubernetes",
-      "commits2026": 6043,
-      "ai2026": 7,
+      "repo": "angular/angular",
+      "commits2026": 3646,
+      "ai2026": 5,
       "share2026": 0.1,
       "sinceShare": 0,
-      "topAgents": "claude-code 7"
+      "topAgents": "claude-code 3, cursor 2"
     },
     {
       "repo": "rust-lang/rust",
-      "commits2026": 21115,
-      "ai2026": 12,
+      "commits2026": 21236,
+      "ai2026": 23,
       "share2026": 0.1,
       "sinceShare": 0,
-      "topAgents": "claude-code 9, copilot 3"
+      "topAgents": "claude-code 12, copilot 6, codex 3"
     },
     {
       "repo": "vuejs/core",
       "commits2026": 305,
-      "ai2026": 0,
-      "share2026": 0,
-      "sinceShare": 0,
-      "topAgents": ""
-    },
-    {
-      "repo": "angular/angular",
-      "commits2026": 3646,
       "ai2026": 0,
       "share2026": 0,
       "sinceShare": 0,
