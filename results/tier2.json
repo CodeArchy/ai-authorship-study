@@ -1,0 +1,940 @@
+{
+  "expressjs/express": {
+    "repo": "expressjs/express",
+    "head": "43fca52d28a422c8be48fd489cbd4f2d6152bab6 2026-11-02T15:15:26-05:00",
+    "since": "2025-01-01",
+    "files": 142,
+    "blamedFiles": 2,
+    "lines": 22046,
+    "aiLines": 3,
+    "aiByYear": {
+      "2026": 3
+    },
+    "agents": {
+      "cursor": 3
+    },
+    "topDirs": {
+      "examples": {
+        "lines": 2134,
+        "ai": 0
+      },
+      "(root)": {
+        "lines": 11,
+        "ai": 0
+      },
+      "lib": {
+        "lines": 2765,
+        "ai": 1
+      },
+      "test": {
+        "lines": 17136,
+        "ai": 2
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 0.01,
+    "minutes": 0
+  },
+  "pandas-dev/pandas": {
+    "repo": "pandas-dev/pandas",
+    "head": "cba083cdf1fdcb722e29eb9c37f8749d63b21fe9 2026-11-26T13:28:01-08:00",
+    "since": "2025-01-01",
+    "files": 1596,
+    "blamedFiles": 1212,
+    "lines": 765654,
+    "aiLines": 143856,
+    "aiByYear": {
+      "2025": 108,
+      "2026": 143748
+    },
+    "agents": {
+      "claude-code": 143800,
+      "cursor": 56
+    },
+    "topDirs": {
+      ".agents": {
+        "lines": 436,
+        "ai": 436
+      },
+      "asv_bench": {
+        "lines": 13245,
+        "ai": 637
+      },
+      "ci": {
+        "lines": 50,
+        "ai": 20
+      },
+      "doc": {
+        "lines": 2288,
+        "ai": 124
+      },
+      "(root)": {
+        "lines": 102,
+        "ai": 0
+      },
+      "pandas": {
+        "lines": 742955,
+        "ai": 142075
+      },
+      "scripts": {
+        "lines": 5906,
+        "ai": 563
+      },
+      "web": {
+        "lines": 672,
+        "ai": 1
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 18.79,
+    "minutes": 0.8
+  },
+  "n8n-io/n8n": {
+    "repo": "n8n-io/n8n",
+    "head": "3dc834b2249e9286384fee1aacfc35db7514ff07 2026-11-26T23:55:50Z",
+    "since": "2025-01-01",
+    "files": 27083,
+    "blamedFiles": 14785,
+    "lines": 5402786,
+    "aiLines": 1768380,
+    "aiByYear": {
+      "2025": 17491,
+      "2026": 1750889
+    },
+    "agents": {
+      "cursor": 237087,
+      "claude-code": 1526361,
+      "copilot": 2612,
+      "codex": 2320
+    },
+    "topDirs": {
+      ".agents": {
+        "lines": 10920,
+        "ai": 10920
+      },
+      ".claude": {
+        "lines": 55,
+        "ai": 0
+      },
+      ".devcontainer": {
+        "lines": 2187,
+        "ai": 1056
+      },
+      ".githooks": {
+        "lines": 36,
+        "ai": 0
+      },
+      ".github": {
+        "lines": 22282,
+        "ai": 12700
+      },
+      "(root)": {
+        "lines": 287,
+        "ai": 208
+      },
+      "docker": {
+        "lines": 36,
+        "ai": 36
+      },
+      "packages": {
+        "lines": 5332177,
+        "ai": 1731798
+      },
+      "scripts": {
+        "lines": 34806,
+        "ai": 11662
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 32.73,
+    "minutes": 18
+  },
+  "BerriAI/litellm": {
+    "repo": "BerriAI/litellm",
+    "head": "566b2597929ec667cd052d4e5f39aed1be66a25e 2026-11-27T00:09:57Z",
+    "since": "2025-01-01",
+    "files": 14651,
+    "blamedFiles": 11965,
+    "lines": 5368253,
+    "aiLines": 1980871,
+    "aiByYear": {
+      "2025": 16770,
+      "2026": 1964101
+    },
+    "agents": {
+      "devin": 1460958,
+      "claude-code": 362856,
+      "cursor": 133509,
+      "openhands": 5533,
+      "copilot": 15459,
+      "codex": 2556
+    },
+    "topDirs": {
+      ".github": {
+        "lines": 3072,
+        "ai": 736
+      },
+      "litellm": {
+        "lines": 2310612,
+        "ai": 655053
+      },
+      "tests": {
+        "lines": 3054569,
+        "ai": 1325082
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 36.9,
+    "minutes": 17.2
+  },
+  "storybookjs/storybook": {
+    "repo": "storybookjs/storybook",
+    "head": "c64325827a5f6bf8189fa27db5fa65f9fd853941 2026-11-26T16:36:46Z",
+    "since": "2025-01-01",
+    "files": 5798,
+    "blamedFiles": 2870,
+    "lines": 767637,
+    "aiLines": 205317,
+    "aiByYear": {
+      "2025": 616,
+      "2026": 204701
+    },
+    "agents": {
+      "copilot": 5060,
+      "claude-code": 175702,
+      "cursor": 22645,
+      "codex": 1910
+    },
+    "topDirs": {
+      ".agents": {
+        "lines": 362,
+        "ai": 0
+      },
+      ".github": {
+        "lines": 1499,
+        "ai": 37
+      },
+      "(root)": {
+        "lines": 99,
+        "ai": 36
+      },
+      ".obvious": {
+        "lines": 362,
+        "ai": 0
+      },
+      ".yarn": {
+        "lines": 1000,
+        "ai": 0
+      },
+      "agent-eval": {
+        "lines": 44129,
+        "ai": 38573
+      },
+      "code": {
+        "lines": 669889,
+        "ai": 160660
+      },
+      "docs": {
+        "lines": 256,
+        "ai": 0
+      },
+      "ecosystem-qa": {
+        "lines": 10049,
+        "ai": 0
+      },
+      "scripts": {
+        "lines": 33387,
+        "ai": 4636
+      },
+      "test-storybooks": {
+        "lines": 6605,
+        "ai": 1375
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 26.75,
+    "minutes": 1.5
+  },
+  "microsoft/vscode": {
+    "repo": "microsoft/vscode",
+    "head": "e8b6d8b546735371b1d04237b0a7c40558ad82a6 2026-11-27T02:48:44Z",
+    "since": "2025-01-01",
+    "files": 16479,
+    "blamedFiles": 11496,
+    "lines": 5646231,
+    "aiLines": 2621391,
+    "aiByYear": {
+      "2025": 263240,
+      "2026": 2358151
+    },
+    "agents": {
+      "copilot": 2608716,
+      "claude-code": 12652,
+      "cursor": 23
+    },
+    "topDirs": {
+      ".agents": {
+        "lines": 568,
+        "ai": 310
+      },
+      ".eslint-plugin-local": {
+        "lines": 12061,
+        "ai": 8776
+      },
+      ".github": {
+        "lines": 8273,
+        "ai": 6090
+      },
+      "(root)": {
+        "lines": 3192,
+        "ai": 545
+      },
+      ".vscode": {
+        "lines": 3533,
+        "ai": 243
+      },
+      "cli": {
+        "lines": 33210,
+        "ai": 11522
+      },
+      "copilot_shim": {
+        "lines": 13425,
+        "ai": 13425
+      },
+      "extensions": {
+        "lines": 1057423,
+        "ai": 384495
+      },
+      "remote": {
+        "lines": 12,
+        "ai": 12
+      },
+      "scripts": {
+        "lines": 13940,
+        "ai": 5448
+      },
+      "src": {
+        "lines": 4466568,
+        "ai": 2174021
+      },
+      "test": {
+        "lines": 34026,
+        "ai": 16504
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 46.43,
+    "minutes": 13.2
+  },
+  "home-assistant/core": {
+    "repo": "home-assistant/core",
+    "head": "1d07105b760c73093145526a51758938e87cc658 2026-11-26T23:11:20+01:00",
+    "since": "2025-01-01",
+    "files": 21021,
+    "blamedFiles": 12927,
+    "lines": 4456275,
+    "aiLines": 690400,
+    "aiByYear": {
+      "2025": 36025,
+      "2026": 654375
+    },
+    "agents": {
+      "claude-code": 426285,
+      "copilot": 259177,
+      "cursor": 4711,
+      "codex": 174,
+      "jules": 19,
+      "gemini-cli": 34
+    },
+    "topDirs": {
+      ".claude": {
+        "lines": 714,
+        "ai": 714
+      },
+      "(root)": {
+        "lines": 24,
+        "ai": 0
+      },
+      "benchmarks": {
+        "lines": 517,
+        "ai": 481
+      },
+      "homeassistant": {
+        "lines": 1744139,
+        "ai": 250180
+      },
+      "mypy_plugins": {
+        "lines": 185,
+        "ai": 0
+      },
+      "packages": {
+        "lines": 47538,
+        "ai": 825
+      },
+      "script": {
+        "lines": 18792,
+        "ai": 2917
+      },
+      "stubs": {
+        "lines": 13,
+        "ai": 0
+      },
+      "tests": {
+        "lines": 2644353,
+        "ai": 435283
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 15.49,
+    "minutes": 144.9
+  },
+  "grafana/grafana": {
+    "repo": "grafana/grafana",
+    "head": "a76409b34ba2cd7d5ec71c52b1e1d0356f53ad51 2026-11-27T01:49:26Z",
+    "since": "2025-01-01",
+    "files": 17770,
+    "blamedFiles": 4585,
+    "lines": 3575965,
+    "aiLines": 350168,
+    "aiByYear": {
+      "2025": 2233,
+      "2026": 347935
+    },
+    "agents": {
+      "claude-code": 288647,
+      "cursor": 47530,
+      "copilot": 13991
+    },
+    "topDirs": {
+      ".github": {
+        "lines": 944,
+        "ai": 0
+      },
+      "(root)": {
+        "lines": 1561,
+        "ai": 45
+      },
+      "apps": {
+        "lines": 283797,
+        "ai": 27868
+      },
+      "devenv": {
+        "lines": 3781,
+        "ai": 798
+      },
+      "e2e-playwright": {
+        "lines": 43920,
+        "ai": 3263
+      },
+      "emails": {
+        "lines": 83,
+        "ai": 0
+      },
+      "hack": {
+        "lines": 7,
+        "ai": 0
+      },
+      "kinds": {
+        "lines": 160,
+        "ai": 0
+      },
+      "packages": {
+        "lines": 379387,
+        "ai": 35595
+      },
+      "pkg": {
+        "lines": 1568660,
+        "ai": 114335
+      },
+      "public": {
+        "lines": 1284381,
+        "ai": 168054
+      },
+      "scripts": {
+        "lines": 9243,
+        "ai": 210
+      },
+      "tools": {
+        "lines": 41,
+        "ai": 0
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 9.79,
+    "minutes": 7.4
+  },
+  "denoland/deno": {
+    "repo": "denoland/deno",
+    "head": "d8c551b5a5b46d8ec3892a91d0364cfcbca2c681 2026-11-17T16:44:23+01:00",
+    "since": "2025-01-01",
+    "files": 6115,
+    "blamedFiles": 725,
+    "lines": 1407987,
+    "aiLines": 81599,
+    "aiByYear": {
+      "2025": 666,
+      "2026": 80933
+    },
+    "agents": {
+      "claude-code": 79007,
+      "copilot": 2085,
+      "codex": 189,
+      "cursor": 318
+    },
+    "topDirs": {
+      ".github": {
+        "lines": 3925,
+        "ai": 1432
+      },
+      "cli": {
+        "lines": 548829,
+        "ai": 5067
+      },
+      "ext": {
+        "lines": 349589,
+        "ai": 43935
+      },
+      "libs": {
+        "lines": 236039,
+        "ai": 10095
+      },
+      "runtime": {
+        "lines": 34678,
+        "ai": 3699
+      },
+      "tests": {
+        "lines": 226760,
+        "ai": 16434
+      },
+      "tools": {
+        "lines": 8167,
+        "ai": 937
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 5.8,
+    "minutes": 0.6
+  },
+  "prisma/prisma": {
+    "repo": "prisma/prisma",
+    "head": "f23d6c17005d08de818afec1a7b7bb3c7737edf6 2026-11-27T04:27:26Z",
+    "since": "2025-01-01",
+    "files": 8640,
+    "blamedFiles": 6873,
+    "lines": 1496200,
+    "aiLines": 669898,
+    "aiByYear": {
+      "2026": 669898
+    },
+    "agents": {
+      "claude-code": 661005,
+      "cursor": 8893
+    },
+    "topDirs": {
+      ".claude": {
+        "lines": 156,
+        "ai": 51
+      },
+      ".github": {
+        "lines": 288,
+        "ai": 86
+      },
+      "apps": {
+        "lines": 3304,
+        "ai": 775
+      },
+      "biome-plugins": {
+        "lines": 74,
+        "ai": 0
+      },
+      "(root)": {
+        "lines": 388,
+        "ai": 30
+      },
+      "examples": {
+        "lines": 42043,
+        "ai": 15114
+      },
+      "packages": {
+        "lines": 1000434,
+        "ai": 467633
+      },
+      "projects": {
+        "lines": 137,
+        "ai": 11
+      },
+      "scripts": {
+        "lines": 25445,
+        "ai": 17393
+      },
+      "skills-contrib": {
+        "lines": 3831,
+        "ai": 212
+      },
+      "skills": {
+        "lines": 23378,
+        "ai": 2373
+      },
+      "test": {
+        "lines": 383292,
+        "ai": 164672
+      },
+      "upgrade-instructions": {
+        "lines": 13430,
+        "ai": 1548
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 44.77,
+    "minutes": 1.7
+  },
+  "oven-sh/bun": {
+    "repo": "oven-sh/bun",
+    "head": "736fe1187a3a000ba9ad23fb0170f743b064be74 2026-11-26T21:28:08-08:00",
+    "since": "2025-01-01",
+    "files": 77618,
+    "blamedFiles": 3368,
+    "lines": 6437612,
+    "aiLines": 453549,
+    "aiByYear": {
+      "2025": 60945,
+      "2026": 392604
+    },
+    "agents": {
+      "claude-code": 451406,
+      "cursor": 2141,
+      "devin": 2
+    },
+    "topDirs": {
+      ".buildkite": {
+        "lines": 2516,
+        "ai": 6
+      },
+      ".claude": {
+        "lines": 266,
+        "ai": 0
+      },
+      "bench": {
+        "lines": 65874,
+        "ai": 2714
+      },
+      "docs": {
+        "lines": 582,
+        "ai": 0
+      },
+      "misctools": {
+        "lines": 2806,
+        "ai": 725
+      },
+      "packages": {
+        "lines": 77293,
+        "ai": 3338
+      },
+      "scripts": {
+        "lines": 22112,
+        "ai": 537
+      },
+      "src": {
+        "lines": 2606115,
+        "ai": 282715
+      },
+      "test": {
+        "lines": 3660048,
+        "ai": 163514
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 7.05,
+    "minutes": 2.9
+  },
+  "rails/rails": {
+    "repo": "rails/rails",
+    "head": "621ad9a25b0fc8db077a00b4ed265c4b1909eb09 2026-11-26T18:15:38-05:00",
+    "since": "2025-01-01",
+    "files": 3590,
+    "blamedFiles": 336,
+    "lines": 616581,
+    "aiLines": 8764,
+    "aiByYear": {
+      "2026": 8764
+    },
+    "agents": {
+      "claude-code": 8697,
+      "cursor": 29,
+      "copilot": 38
+    },
+    "topDirs": {
+      ".github": {
+        "lines": 29,
+        "ai": 0
+      },
+      "(root)": {
+        "lines": 132,
+        "ai": 0
+      },
+      "actioncable": {
+        "lines": 12227,
+        "ai": 329
+      },
+      "actionmailbox": {
+        "lines": 4087,
+        "ai": 32
+      },
+      "actionmailer": {
+        "lines": 7181,
+        "ai": 8
+      },
+      "actionpack": {
+        "lines": 85616,
+        "ai": 1652
+      },
+      "actiontext": {
+        "lines": 9863,
+        "ai": 383
+      },
+      "actionview": {
+        "lines": 55671,
+        "ai": 476
+      },
+      "activejob": {
+        "lines": 13330,
+        "ai": 55
+      },
+      "activemodel": {
+        "lines": 23461,
+        "ai": 125
+      },
+      "activerecord": {
+        "lines": 230817,
+        "ai": 4302
+      },
+      "activestorage": {
+        "lines": 19379,
+        "ai": 46
+      },
+      "activesupport": {
+        "lines": 82830,
+        "ai": 1051
+      },
+      "guides": {
+        "lines": 6411,
+        "ai": 0
+      },
+      "railties": {
+        "lines": 62789,
+        "ai": 305
+      },
+      "tasks": {
+        "lines": 53,
+        "ai": 0
+      },
+      "tools": {
+        "lines": 2705,
+        "ai": 0
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 1.42,
+    "minutes": 0.1
+  },
+  "python/cpython": {
+    "repo": "python/cpython",
+    "head": "5dbe2ac850b7b180685ed6008d5b9d459fd4934f 2026-11-27T00:15:39+01:00",
+    "since": "2025-01-01",
+    "files": 2385,
+    "blamedFiles": 367,
+    "lines": 1204729,
+    "aiLines": 26543,
+    "aiByYear": {
+      "2025": 1374,
+      "2026": 25169
+    },
+    "agents": {
+      "copilot": 56,
+      "claude-code": 26487
+    },
+    "topDirs": {
+      "Doc": {
+        "lines": 6447,
+        "ai": 0
+      },
+      "Lib": {
+        "lines": 1124123,
+        "ai": 24991
+      },
+      "Mac": {
+        "lines": 2012,
+        "ai": 0
+      },
+      "Misc": {
+        "lines": 853,
+        "ai": 0
+      },
+      "Modules": {
+        "lines": 3453,
+        "ai": 0
+      },
+      "PC": {
+        "lines": 2561,
+        "ai": 0
+      },
+      "PCbuild": {
+        "lines": 480,
+        "ai": 0
+      },
+      "Parser": {
+        "lines": 2887,
+        "ai": 0
+      },
+      "Platforms": {
+        "lines": 6663,
+        "ai": 0
+      },
+      "Programs": {
+        "lines": 133,
+        "ai": 0
+      },
+      "Tools": {
+        "lines": 55117,
+        "ai": 1552
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 2.2,
+    "minutes": 0.7
+  },
+  "vercel/next.js": {
+    "repo": "vercel/next.js",
+    "head": "0173455ce60633b2c91e164cf9cbf934a2ab5a77 2026-11-26T23:17:03Z",
+    "since": "2025-01-01",
+    "files": 27395,
+    "blamedFiles": 1606,
+    "lines": 2491013,
+    "aiLines": 59869,
+    "aiByYear": {
+      "2025": 4,
+      "2026": 59865
+    },
+    "agents": {
+      "claude-code": 53063,
+      "cursor": 6279,
+      "copilot": 524,
+      "devin": 3
+    },
+    "topDirs": {
+      ".agents": {
+        "lines": 5203,
+        "ai": 5155
+      },
+      ".config": {
+        "lines": 64,
+        "ai": 2
+      },
+      ".github": {
+        "lines": 3060,
+        "ai": 0
+      },
+      "apps": {
+        "lines": 9653,
+        "ai": 0
+      },
+      "bench": {
+        "lines": 15108,
+        "ai": 7855
+      },
+      "crates": {
+        "lines": 89127,
+        "ai": 3039
+      },
+      "(root)": {
+        "lines": 2787,
+        "ai": 4
+      },
+      "evals": {
+        "lines": 11999,
+        "ai": 81
+      },
+      "examples": {
+        "lines": 65303,
+        "ai": 1083
+      },
+      "packages": {
+        "lines": 1199474,
+        "ai": 10925
+      },
+      "rspack": {
+        "lines": 1771,
+        "ai": 0
+      },
+      "scripts": {
+        "lines": 16255,
+        "ai": 1411
+      },
+      "test-config-errors": {
+        "lines": 16,
+        "ai": 0
+      },
+      "test": {
+        "lines": 583827,
+        "ai": 12584
+      },
+      "turbo": {
+        "lines": 180,
+        "ai": 0
+      },
+      "turbopack": {
+        "lines": 487186,
+        "ai": 17730
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 2.4,
+    "minutes": 1.9
+  },
+  "facebook/react": {
+    "repo": "facebook/react",
+    "head": "edae846a9a17442c00429f2b15375afbfa0376c9 2026-11-25T12:49:58-05:00",
+    "since": "2025-01-01",
+    "files": 4578,
+    "blamedFiles": 164,
+    "lines": 822689,
+    "aiLines": 6330,
+    "aiByYear": {
+      "2026": 6330
+    },
+    "agents": {
+      "cursor": 171,
+      "claude-code": 6157,
+      "codex": 2
+    },
+    "topDirs": {
+      "(root)": {
+        "lines": 830,
+        "ai": 2
+      },
+      "compiler": {
+        "lines": 193877,
+        "ai": 269
+      },
+      "fixtures": {
+        "lines": 36415,
+        "ai": 99
+      },
+      "flow-typed": {
+        "lines": 13746,
+        "ai": 0
+      },
+      "packages": {
+        "lines": 541212,
+        "ai": 4825
+      },
+      "scripts": {
+        "lines": 36609,
+        "ai": 1135
+      }
+    },
+    "blameFailed": 0,
+    "aiShareOfAllLines": 0.77,
+    "minutes": 0.1
+  }
+}

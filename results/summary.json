@@ -1,0 +1,753 @@
+{
+  "generatedAt": "2026-12-01T17:58:18.914Z",
+  "totals": {
+    "repos": 62,
+    "commits": 859705,
+    "aiCommits": 49195,
+    "maintenanceBotCommits": 29247,
+    "agents": {
+      "claude-code": 21817,
+      "copilot": 18768,
+      "devin": 5589,
+      "cursor": 1829,
+      "codex": 544,
+      "gemini-cli": 448,
+      "cline": 148,
+      "jules": 26,
+      "openhands": 22,
+      "aider": 4
+    }
+  },
+  "trend": [
+    {
+      "quarter": "2023-Q1",
+      "repos": 50,
+      "commits": 41020,
+      "aiCommits": 0,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 0,
+      "agents": {}
+    },
+    {
+      "quarter": "2023-Q2",
+      "repos": 52,
+      "commits": 43220,
+      "aiCommits": 0,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 0,
+      "agents": {}
+    },
+    {
+      "quarter": "2023-Q3",
+      "repos": 53,
+      "commits": 45945,
+      "aiCommits": 0,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 0,
+      "agents": {}
+    },
+    {
+      "quarter": "2023-Q4",
+      "repos": 56,
+      "commits": 45119,
+      "aiCommits": 2,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 1,
+      "agents": {
+        "aider": 2
+      }
+    },
+    {
+      "quarter": "2024-Q1",
+      "repos": 57,
+      "commits": 52236,
+      "aiCommits": 0,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 0,
+      "agents": {}
+    },
+    {
+      "quarter": "2024-Q2",
+      "repos": 56,
+      "commits": 47847,
+      "aiCommits": 0,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 0,
+      "agents": {}
+    },
+    {
+      "quarter": "2024-Q3",
+      "repos": 59,
+      "commits": 50346,
+      "aiCommits": 2,
+      "pooledShare": 0,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 2,
+      "agents": {
+        "devin": 1,
+        "copilot": 1
+      }
+    },
+    {
+      "quarter": "2024-Q4",
+      "repos": 59,
+      "commits": 45668,
+      "aiCommits": 6,
+      "pooledShare": 0.01,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 3,
+      "agents": {
+        "devin": 2,
+        "copilot": 4
+      }
+    },
+    {
+      "quarter": "2025-Q1",
+      "repos": 59,
+      "commits": 49600,
+      "aiCommits": 19,
+      "pooledShare": 0.04,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 10,
+      "agents": {
+        "copilot": 17,
+        "openhands": 2
+      }
+    },
+    {
+      "quarter": "2025-Q2",
+      "repos": 60,
+      "commits": 49469,
+      "aiCommits": 293,
+      "pooledShare": 0.59,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 21,
+      "agents": {
+        "copilot": 160,
+        "devin": 2,
+        "claude-code": 19,
+        "cursor": 12,
+        "jules": 2,
+        "cline": 95,
+        "openhands": 3
+      }
+    },
+    {
+      "quarter": "2025-Q3",
+      "repos": 60,
+      "commits": 54658,
+      "aiCommits": 984,
+      "pooledShare": 1.8,
+      "medianRepoShare": 0,
+      "reposWithAnyAI": 29,
+      "agents": {
+        "copilot": 482,
+        "claude-code": 316,
+        "devin": 2,
+        "cursor": 23,
+        "gemini-cli": 123,
+        "jules": 12,
+        "codex": 3,
+        "cline": 12,
+        "aider": 2,
+        "openhands": 9
+      }
+    },
+    {
+      "quarter": "2025-Q4",
+      "repos": 61,
+      "commits": 53798,
+      "aiCommits": 1529,
+      "pooledShare": 2.84,
+      "medianRepoShare": 0.61,
+      "reposWithAnyAI": 40,
+      "agents": {
+        "copilot": 952,
+        "claude-code": 447,
+        "cursor": 34,
+        "gemini-cli": 86,
+        "jules": 9,
+        "openhands": 1
+      }
+    },
+    {
+      "quarter": "2026-Q1",
+      "repos": 62,
+      "commits": 66535,
+      "aiCommits": 6138,
+      "pooledShare": 9.23,
+      "medianRepoShare": 2.66,
+      "reposWithAnyAI": 54,
+      "agents": {
+        "copilot": 2254,
+        "claude-code": 3389,
+        "cursor": 182,
+        "gemini-cli": 125,
+        "jules": 3,
+        "codex": 177,
+        "cline": 3,
+        "openhands": 5
+      }
+    },
+    {
+      "quarter": "2026-Q2",
+      "repos": 61,
+      "commits": 67697,
+      "aiCommits": 8547,
+      "pooledShare": 12.63,
+      "medianRepoShare": 4.81,
+      "reposWithAnyAI": 52,
+      "agents": {
+        "claude-code": 3705,
+        "copilot": 3709,
+        "codex": 298,
+        "cursor": 567,
+        "gemini-cli": 61,
+        "devin": 202,
+        "cline": 4,
+        "openhands": 1
+      }
+    },
+    {
+      "quarter": "2026-Q3",
+      "repos": 60,
+      "commits": 80720,
+      "aiCommits": 14816,
+      "pooledShare": 18.35,
+      "medianRepoShare": 4.85,
+      "reposWithAnyAI": 54,
+      "agents": {
+        "codex": 55,
+        "claude-code": 5500,
+        "cursor": 707,
+        "copilot": 5320,
+        "devin": 3172,
+        "gemini-cli": 31,
+        "cline": 31
+      }
+    },
+    {
+      "quarter": "2026-Q4",
+      "repos": 60,
+      "commits": 65694,
+      "aiCommits": 16855,
+      "pooledShare": 25.66,
+      "medianRepoShare": 4.58,
+      "reposWithAnyAI": 48,
+      "agents": {
+        "claude-code": 8438,
+        "copilot": 5869,
+        "cursor": 303,
+        "codex": 11,
+        "devin": 2208,
+        "gemini-cli": 22,
+        "cline": 3,
+        "openhands": 1
+      }
+    }
+  ],
+  "perRepo2026": [
+    {
+      "repo": "pandas-dev/pandas",
+      "commits2026": 2890,
+      "ai2026": 1675,
+      "share2026": 58,
+      "sinceShare": 19.3,
+      "topAgents": "claude-code 1672, cursor 2, copilot 1"
+    },
+    {
+      "repo": "dotnet/runtime",
+      "commits2026": 6574,
+      "ai2026": 3535,
+      "share2026": 53.8,
+      "sinceShare": 16.2,
+      "topAgents": "copilot 3470, claude-code 34, cursor 31"
+    },
+    {
+      "repo": "microsoft/vscode",
+      "commits2026": 23931,
+      "ai2026": 10994,
+      "share2026": 45.9,
+      "sinceShare": 19.8,
+      "topAgents": "copilot 10910, claude-code 77, cursor 7"
+    },
+    {
+      "repo": "dotnet/aspnetcore",
+      "commits2026": 1730,
+      "ai2026": 682,
+      "share2026": 39.4,
+      "sinceShare": 11.9,
+      "topAgents": "copilot 679, claude-code 3"
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "commits2026": 11107,
+      "ai2026": 4268,
+      "share2026": 38.4,
+      "sinceShare": 21.2,
+      "topAgents": "claude-code 3842, cursor 416, copilot 5"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "commits2026": 22231,
+      "ai2026": 7070,
+      "share2026": 31.8,
+      "sinceShare": 15,
+      "topAgents": "devin 5261, claude-code 1414, cursor 341"
+    },
+    {
+      "repo": "continuedev/continue",
+      "commits2026": 526,
+      "ai2026": 154,
+      "share2026": 29.3,
+      "sinceShare": 1.4,
+      "topAgents": "claude-code 143, cursor 10, openhands 1"
+    },
+    {
+      "repo": "storybookjs/storybook",
+      "commits2026": 10491,
+      "ai2026": 3059,
+      "share2026": 29.2,
+      "sinceShare": 10.2,
+      "topAgents": "claude-code 2515, copilot 273, cursor 260"
+    },
+    {
+      "repo": "gohugoio/hugo",
+      "commits2026": 567,
+      "ai2026": 133,
+      "share2026": 23.5,
+      "sinceShare": 6,
+      "topAgents": "claude-code 133"
+    },
+    {
+      "repo": "microsoft/TypeScript",
+      "commits2026": 1740,
+      "ai2026": 407,
+      "share2026": 23.4,
+      "sinceShare": 8.9,
+      "topAgents": "copilot 397, claude-code 8, cursor 1"
+    },
+    {
+      "repo": "home-assistant/core",
+      "commits2026": 22430,
+      "ai2026": 5033,
+      "share2026": 22.4,
+      "sinceShare": 7.9,
+      "topAgents": "claude-code 3927, copilot 1063, cursor 35"
+    },
+    {
+      "repo": "vitest-dev/vitest",
+      "commits2026": 1107,
+      "ai2026": 209,
+      "share2026": 18.9,
+      "sinceShare": 5.6,
+      "topAgents": "claude-code 122, codex 71, copilot 15"
+    },
+    {
+      "repo": "denoland/deno",
+      "commits2026": 2689,
+      "ai2026": 419,
+      "share2026": 15.6,
+      "sinceShare": 4.8,
+      "topAgents": "claude-code 401, copilot 13, cursor 3"
+    },
+    {
+      "repo": "grafana/grafana",
+      "commits2026": 11995,
+      "ai2026": 1609,
+      "share2026": 13.4,
+      "sinceShare": 4.7,
+      "topAgents": "claude-code 1236, cursor 343, copilot 30"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "commits2026": 3501,
+      "ai2026": 416,
+      "share2026": 11.9,
+      "sinceShare": 3.2,
+      "topAgents": "claude-code 397, cursor 9, copilot 6"
+    },
+    {
+      "repo": "caddyserver/caddy",
+      "commits2026": 464,
+      "ai2026": 55,
+      "share2026": 11.9,
+      "sinceShare": 4.2,
+      "topAgents": "copilot 33, claude-code 22"
+    },
+    {
+      "repo": "supabase/supabase",
+      "commits2026": 6229,
+      "ai2026": 713,
+      "share2026": 11.4,
+      "sinceShare": 3.3,
+      "topAgents": "claude-code 613, cursor 59, copilot 40"
+    },
+    {
+      "repo": "oven-sh/bun",
+      "commits2026": 4579,
+      "ai2026": 500,
+      "share2026": 10.9,
+      "sinceShare": 6.5,
+      "topAgents": "claude-code 500"
+    },
+    {
+      "repo": "prisma/prisma",
+      "commits2026": 7206,
+      "ai2026": 761,
+      "share2026": 10.6,
+      "sinceShare": 9,
+      "topAgents": "claude-code 737, cursor 24"
+    },
+    {
+      "repo": "mastra-ai/mastra",
+      "commits2026": 12154,
+      "ai2026": 1219,
+      "share2026": 10,
+      "sinceShare": 5.9,
+      "topAgents": "claude-code 824, devin 319, cursor 32"
+    },
+    {
+      "repo": "python/cpython",
+      "commits2026": 4800,
+      "ai2026": 451,
+      "share2026": 9.4,
+      "sinceShare": 2.4,
+      "topAgents": "claude-code 449, copilot 2"
+    },
+    {
+      "repo": "rails/rails",
+      "commits2026": 2589,
+      "ai2026": 241,
+      "share2026": 9.3,
+      "sinceShare": 2.7,
+      "topAgents": "claude-code 238, copilot 2, cursor 1"
+    },
+    {
+      "repo": "mui/material-ui",
+      "commits2026": 1176,
+      "ai2026": 105,
+      "share2026": 8.9,
+      "sinceShare": 2,
+      "topAgents": "claude-code 96, copilot 7, cursor 2"
+    },
+    {
+      "repo": "facebook/react",
+      "commits2026": 559,
+      "ai2026": 48,
+      "share2026": 8.6,
+      "sinceShare": 0.8,
+      "topAgents": "claude-code 44, cursor 3, codex 1"
+    },
+    {
+      "repo": "expressjs/express",
+      "commits2026": 49,
+      "ai2026": 4,
+      "share2026": 8.2,
+      "sinceShare": 1.4,
+      "topAgents": "claude-code 3, cursor 1"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "commits2026": 2903,
+      "ai2026": 239,
+      "share2026": 8.2,
+      "sinceShare": 6.9,
+      "topAgents": "gemini-cli 237, jules 2"
+    },
+    {
+      "repo": "biomejs/biome",
+      "commits2026": 2419,
+      "ai2026": 174,
+      "share2026": 7.2,
+      "sinceShare": 2.5,
+      "topAgents": "claude-code 166, copilot 5, codex 3"
+    },
+    {
+      "repo": "vercel/ai",
+      "commits2026": 3844,
+      "ai2026": 267,
+      "share2026": 6.9,
+      "sinceShare": 3.2,
+      "topAgents": "claude-code 212, cursor 49, copilot 5"
+    },
+    {
+      "repo": "vercel/next.js",
+      "commits2026": 4937,
+      "ai2026": 308,
+      "share2026": 6.2,
+      "sinceShare": 1.4,
+      "topAgents": "claude-code 255, cursor 49, copilot 4"
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "commits2026": 968,
+      "ai2026": 59,
+      "share2026": 6.1,
+      "sinceShare": 3.1,
+      "topAgents": "claude-code 35, cursor 15, copilot 8"
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "commits2026": 343,
+      "ai2026": 21,
+      "share2026": 6.1,
+      "sinceShare": 1.3,
+      "topAgents": "claude-code 20, codex 1"
+    },
+    {
+      "repo": "astral-sh/uv",
+      "commits2026": 2723,
+      "ai2026": 151,
+      "share2026": 5.5,
+      "sinceShare": 1.6,
+      "topAgents": "claude-code 141, codex 10"
+    },
+    {
+      "repo": "cline/cline",
+      "commits2026": 3328,
+      "ai2026": 179,
+      "share2026": 5.4,
+      "sinceShare": 4.2,
+      "topAgents": "claude-code 72, cursor 49, cline 41"
+    },
+    {
+      "repo": "excalidraw/excalidraw",
+      "commits2026": 284,
+      "ai2026": 14,
+      "share2026": 4.9,
+      "sinceShare": 1.1,
+      "topAgents": "claude-code 11, copilot 2, cursor 1"
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "commits2026": 528,
+      "ai2026": 22,
+      "share2026": 4.2,
+      "sinceShare": 0.3,
+      "topAgents": "claude-code 20, copilot 1, cursor 1"
+    },
+    {
+      "repo": "nestjs/nest",
+      "commits2026": 1205,
+      "ai2026": 50,
+      "share2026": 4.1,
+      "sinceShare": 2.3,
+      "topAgents": "claude-code 39, copilot 8, cursor 3"
+    },
+    {
+      "repo": "remix-run/react-router",
+      "commits2026": 730,
+      "ai2026": 30,
+      "share2026": 4.1,
+      "sinceShare": 0.7,
+      "topAgents": "claude-code 19, copilot 8, codex 1"
+    },
+    {
+      "repo": "vitejs/vite",
+      "commits2026": 1013,
+      "ai2026": 39,
+      "share2026": 3.8,
+      "sinceShare": 1.5,
+      "topAgents": "copilot 17, claude-code 16, codex 5"
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "commits2026": 668,
+      "ai2026": 25,
+      "share2026": 3.7,
+      "sinceShare": 0.6,
+      "topAgents": "claude-code 19, copilot 4, codex 2"
+    },
+    {
+      "repo": "openai/codex",
+      "commits2026": 11668,
+      "ai2026": 353,
+      "share2026": 3,
+      "sinceShare": 2.6,
+      "topAgents": "codex 348, claude-code 5"
+    },
+    {
+      "repo": "laravel/framework",
+      "commits2026": 2336,
+      "ai2026": 70,
+      "share2026": 3,
+      "sinceShare": 0.9,
+      "topAgents": "claude-code 67, copilot 3"
+    },
+    {
+      "repo": "tauri-apps/tauri",
+      "commits2026": 551,
+      "ai2026": 14,
+      "share2026": 2.5,
+      "sinceShare": 0.5,
+      "topAgents": "claude-code 13, copilot 1"
+    },
+    {
+      "repo": "microsoft/playwright",
+      "commits2026": 2682,
+      "ai2026": 64,
+      "share2026": 2.4,
+      "sinceShare": 0.8,
+      "topAgents": "copilot 52, claude-code 10, cursor 2"
+    },
+    {
+      "repo": "zed-industries/zed",
+      "commits2026": 7144,
+      "ai2026": 155,
+      "share2026": 2.2,
+      "sinceShare": 0.5,
+      "topAgents": "claude-code 144, copilot 7, cursor 3"
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "commits2026": 1550,
+      "ai2026": 30,
+      "share2026": 1.9,
+      "sinceShare": 0.3,
+      "topAgents": "claude-code 27, copilot 3"
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "commits2026": 6480,
+      "ai2026": 123,
+      "share2026": 1.9,
+      "sinceShare": 0.8,
+      "topAgents": "claude-code 120, copilot 2, cursor 1"
+    },
+    {
+      "repo": "astral-sh/ruff",
+      "commits2026": 4374,
+      "ai2026": 76,
+      "share2026": 1.7,
+      "sinceShare": 0.5,
+      "topAgents": "claude-code 66, codex 10"
+    },
+    {
+      "repo": "withastro/astro",
+      "commits2026": 1984,
+      "ai2026": 31,
+      "share2026": 1.6,
+      "sinceShare": 0.4,
+      "topAgents": "claude-code 23, copilot 7, cursor 1"
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "commits2026": 549,
+      "ai2026": 4,
+      "share2026": 0.7,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 3, copilot 1"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "commits2026": 5206,
+      "ai2026": 37,
+      "share2026": 0.7,
+      "sinceShare": 0.3,
+      "topAgents": "claude-code 31, copilot 6"
+    },
+    {
+      "repo": "nodejs/node",
+      "commits2026": 3918,
+      "ai2026": 18,
+      "share2026": 0.5,
+      "sinceShare": 0.2,
+      "topAgents": "claude-code 15, cursor 2, codex 1"
+    },
+    {
+      "repo": "ollama/ollama",
+      "commits2026": 1084,
+      "ai2026": 5,
+      "share2026": 0.5,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 3, codex 1, copilot 1"
+    },
+    {
+      "repo": "golang/go",
+      "commits2026": 4079,
+      "ai2026": 15,
+      "share2026": 0.4,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 11, copilot 4"
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "commits2026": 975,
+      "ai2026": 3,
+      "share2026": 0.3,
+      "sinceShare": 0.1,
+      "topAgents": "cursor 1, claude-code 1, copilot 1"
+    },
+    {
+      "repo": "hashicorp/terraform",
+      "commits2026": 1221,
+      "ai2026": 3,
+      "share2026": 0.2,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 3"
+    },
+    {
+      "repo": "tokio-rs/tokio",
+      "commits2026": 530,
+      "ai2026": 1,
+      "share2026": 0.2,
+      "sinceShare": 0.1,
+      "topAgents": "claude-code 1"
+    },
+    {
+      "repo": "kubernetes/kubernetes",
+      "commits2026": 6043,
+      "ai2026": 7,
+      "share2026": 0.1,
+      "sinceShare": 0,
+      "topAgents": "claude-code 7"
+    },
+    {
+      "repo": "rust-lang/rust",
+      "commits2026": 21115,
+      "ai2026": 12,
+      "share2026": 0.1,
+      "sinceShare": 0,
+      "topAgents": "claude-code 9, copilot 3"
+    },
+    {
+      "repo": "vuejs/core",
+      "commits2026": 305,
+      "ai2026": 0,
+      "share2026": 0,
+      "sinceShare": 0,
+      "topAgents": ""
+    },
+    {
+      "repo": "angular/angular",
+      "commits2026": 3646,
+      "ai2026": 0,
+      "share2026": 0,
+      "sinceShare": 0,
+      "topAgents": ""
+    },
+    {
+      "repo": "django/django",
+      "commits2026": 964,
+      "ai2026": 0,
+      "share2026": 0,
+      "sinceShare": 0,
+      "topAgents": ""
+    },
+    {
+      "repo": "spring-projects/spring-boot",
+      "commits2026": 3066,
+      "ai2026": 1,
+      "share2026": 0,
+      "sinceShare": 0,
+      "topAgents": "claude-code 1"
+    }
+  ]
+}
