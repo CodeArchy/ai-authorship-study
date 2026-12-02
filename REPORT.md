@@ -111,8 +111,41 @@ pydantic; and 0 in Vue, Django and Spring Boot. All 62 are in `results/repos-202
 
 ### 5. How much of today's code came from AI commits (Tier 2)
 
-**Being re-run with the corrected classifier at the 26 November cutoff.** The v1 figures (median 9.8% of today's lines,
-pooled 22.4%) will be replaced here.
+For 15 of the repos: of the lines in the files the Map indexes at each repo's last commit before the cutoff, how many
+were last changed in an AI-attributed commit. That's 40.5 million lines.
+
+| Repository | Today's lines | From AI commits | Share | Main tools | Commit share 2026 (Tier 1) |
+|---|---:|---:|---:|---|---:|
+| microsoft/vscode | 5,645,970 | 2,621,193 | **46.4%** | Copilot, Claude Code | 46.0% |
+| prisma/prisma | 1,490,951 | 669,435 | **44.9%** | Claude Code, Cursor | 10.9% |
+| BerriAI/litellm | 5,368,016 | 2,017,460 | **37.6%** | Devin, Claude Code | 34.3% |
+| n8n-io/n8n | 5,402,786 | 1,872,107 | **34.7%** | Claude Code, Cursor | 39.4% |
+| storybookjs/storybook | 767,632 | 212,218 | 27.6% | Claude Code, Cursor | 30.1% |
+| pandas-dev/pandas | 765,654 | 143,856 | 18.8% | Claude Code | 58.0% |
+| home-assistant/core | 4,456,275 | 692,139 | 15.5% | Claude Code, Copilot | 22.4% |
+| grafana/grafana | 3,575,438 | 381,329 | 10.7% | Claude Code, Cursor | 14.6% |
+| oven-sh/bun | 6,437,071 | 538,446 | 8.4% | Claude Code, Cursor | 11.0% |
+| denoland/deno | 1,407,987 | 81,700 | 5.8% | Claude Code, Copilot | 15.6% |
+| vercel/next.js | 2,491,013 | 60,966 | 2.4% | Claude Code, Cursor | 6.3% |
+| python/cpython | 1,204,729 | 26,574 | 2.2% | Claude Code, Copilot | 9.5% |
+| rails/rails | 616,581 | 9,167 | 1.5% | Claude Code, Copilot | 10.0% |
+| facebook/react | 822,689 | 6,951 | 0.8% | Claude Code, Amp | 8.8% |
+| expressjs/express | 22,046 | 3 | 0.0% | Cursor | 8.2% |
+| **All 15 (pooled)** | **40,474,838** | **9,333,544** | **23.1%** | | |
+
+- **Median repo: 10.7%** of today's lines were last changed in an AI-attributed commit. Pooled it's 23.1%, or **19.3% without VS Code**. Quote the median with the pooled figure, as in finding 1.
+- **It's recent.** 95% of these lines come from 2026 commits and the rest from 2025.
+- **By tool (share of AI lines):** Claude Code 46%, Copilot 31%, Devin 16% (almost all LiteLLM), Cursor 5%, cubic 2%.
+- **Lines and commits don't track each other.**
+  - Where AI commits are small fixes and tests, the share of lines is much lower than the share of commits: pandas 19% of lines vs 58% of 2026 commits, cpython 2% vs 9%, Deno 6% vs 16%, Rails 1.5% vs 10%. Older code that nobody has touched also dilutes the line share.
+  - Where AI commits rewrite whole areas, the line share is higher. prisma is 45% of lines vs 11% of commits: its `main` has a fresh history from October 2025, and its AI-attributed commits since 2026-Q3 changed much of that code.
+- **VS Code's 46% is real, but read it carefully.**
+  - Most of VS Code's squash-merged PRs carry `Co-authored-by: Copilot`, the coding agent's account.
+  - A squash commit counts as co-authored for every line in it, even when Copilot wrote only part of the PR.
+  - So this measures "last changed in a commit Copilot co-authored", not "written by Copilot". The same applies to every repo that squash-merges.
+- **Same lower bound as Tier 1.** Lines from an AI commit that a person later touched (even to reformat them) count as the person's. A file renamed after its AI commit isn't blamed. Lines older than 2025-01-01 count as "before 2025".
+- 0 files failed `git blame`. Clones carry history since 2025-01-01, except prisma, whose whole history is newer, so it was cloned in full.
+- Compared with v1, the corrected classifier moved Tier 2 little (median 9.8% → 10.7%): the repos it changed most (Node.js, Mastra, llama.cpp) aren't among these 15.
 
 ## What not to claim
 

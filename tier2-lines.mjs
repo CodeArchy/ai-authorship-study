@@ -26,7 +26,7 @@ const run = promisify(execFile);
 const SINCE = '2025-01-01';
 // Measure each repository at its last commit before this (override with STUDY_UNTIL), as Tier 1's window ends there.
 const UNTIL = process.env.STUDY_UNTIL ?? '2026-11-27T00:00:00Z';
-const DEFAULT = ['pandas-dev/pandas', 'n8n-io/n8n', 'BerriAI/litellm', 'storybookjs/storybook', 'microsoft/vscode', 'home-assistant/core', 'grafana/grafana', 'denoland/deno', 'prisma/prisma', 'oven-sh/bun', 'rails/rails', 'python/cpython', 'vercel/next.js', 'facebook/react'];
+const DEFAULT = ['expressjs/express', 'pandas-dev/pandas', 'n8n-io/n8n', 'BerriAI/litellm', 'storybookjs/storybook', 'microsoft/vscode', 'home-assistant/core', 'grafana/grafana', 'denoland/deno', 'prisma/prisma', 'oven-sh/bun', 'rails/rails', 'python/cpython', 'vercel/next.js', 'facebook/react'];
 const clones = path.resolve(process.argv[2] ?? 'clones-full');
 const repos = process.argv.slice(3).length ? process.argv.slice(3) : DEFAULT;
 const outFile = path.join(here, 'results/tier2.json');
