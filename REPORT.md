@@ -14,7 +14,7 @@ shows. It credits a commit to an AI tool only from evidence written into git:
 - a `Co-authored-by:` trailer naming the tool by its account, its no-reply address, or its name with the vendor's domain
   or a bot account (`Claude <noreply@anthropic.com>`, `Copilot <…+Copilot@users.noreply.github.com>`);
 - a coding agent's bot account as the author (`copilot-swe-agent[bot]`, `devin-ai-integration[bot]`);
-- a declaration trailer: `Assisted-by:` (the convention of the Linux kernel and Node.js), `Made-with:` or `AI-assisted:`,
+- a declaration trailer: `Assisted-by:` (the Linux kernel's convention, also used by Node.js and llama.cpp contributors), `Made-with:` or `AI-assisted:`,
   when its value names a tool or a model;
 - a marker the tool adds ("Generated with Claude Code", Aider's `aider:`, "Made by [Open SWE]");
 - a link to an agent session (`claude.ai/code/session_…`, `chatgpt.com/codex/tasks/…`, Amp threads, OpenCode, Devin, Jules).

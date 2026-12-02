@@ -20,7 +20,7 @@ Nothing here guesses from code style. A commit counts only if git records an AI 
 
 - a `Co-authored-by:` trailer naming the tool (Claude Code, Copilot, Cursor, Codex, Gemini, Devin, Mastra Code, OpenCode, Amp, …);
 - a coding agent's bot account as the author (Copilot's coding agent, Devin, Jules, Factory, Open SWE, …);
-- an `Assisted-by:`, `Made-with:` or `AI-assisted:` trailer naming a tool or a model (Node.js and the Linux kernel ask for `Assisted-by:`);
+- an `Assisted-by:`, `Made-with:` or `AI-assisted:` trailer naming a tool or a model (the Linux kernel asks for `Assisted-by:`, and Node.js and llama.cpp contributors use it);
 - a marker the tool adds ("Generated with Claude Code", Aider's `aider:` prefix) or a link to an agent session.
 
 Autocomplete, chat copy-paste, tools that add no trailer, AI help mentioned only in prose, and squash-merges that drop
