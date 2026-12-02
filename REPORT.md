@@ -156,7 +156,7 @@ were last changed in an AI-attributed commit. That's 40.5 million lines.
 - Not "open source as a whole". The 62 are popular projects, and 13 of them build AI or LLM tools (Cline, Continue,
   Codex, Gemini CLI, Mastra, LiteLLM, Ollama, LangChain, LlamaIndex, Vercel AI SDK, llama.cpp, Open WebUI,
   Transformers). They move the headline little: without them, 2026-Q4 is 30.3% pooled and 8.4% median (all 62: 28.7%
-  and 9.3%); without the seven AI coding tools and gateways alone, 28.3% and 9.3%.
+  and 9.3%); without Cline, Continue, Codex, Gemini CLI, Mastra, LiteLLM and Ollama alone, 28.3% and 9.3%.
 
 ## Validation and corrections
 
