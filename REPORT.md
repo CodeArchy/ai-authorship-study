@@ -7,8 +7,8 @@ Ruby, PHP, Java, C# and C/C++ (list in `repos.mjs`). They were chosen for reach,
 
 ## Method
 
-The classifier is CodeArchy's own (`classifyCommit` in `@codearchy/core`, the version in
-[CodeArchy PR #102](https://github.com/CodeArchy/codearchy/pull/102)), so the numbers match what its Authorship lens
+The classifier is CodeArchy's own (`classifyCommit` in `@codearchy/core`, the version merged in
+[CodeArchy PR #102](https://github.com/CodeArchy/codearchy/pull/102), commit `8682cd0`), so the numbers match what its Authorship lens
 shows. It credits a commit to an AI tool only from evidence written into git:
 
 - a `Co-authored-by:` trailer naming the tool by its account, its no-reply address, or its name with the vendor's domain

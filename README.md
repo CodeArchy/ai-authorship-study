@@ -53,9 +53,9 @@ You need Node.js 22.18 or newer, pnpm, git, and a few GB of disk for the clones.
 
 ```bash
 # 1. CodeArchy, whose classifier this uses, built, next to this repository.
-#    It needs PR #102 (until it's released, check out that branch: fix/authorship-vendor-staff).
+#    The results were made with the classifier as merged in PR #102 (commit 8682cd0, released in 2.2.1).
 git clone https://github.com/CodeArchy/codearchy.git
-(cd codearchy && git checkout fix/authorship-vendor-staff && pnpm install && pnpm build)
+(cd codearchy && git checkout 8682cd0 && pnpm install && pnpm build)
 
 # 2. This repository
 git clone https://github.com/CodeArchy/ai-authorship-study.git
