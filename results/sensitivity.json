@@ -1,0 +1,47 @@
+{
+  "all": {
+    "repositories": 62,
+    "q4Repositories": 60,
+    "q4Pooled": 28.7,
+    "q4Median": 9.3,
+    "pooled2026": 18.9
+  },
+  "withoutSeven": {
+    "excluded": [
+      "cline/cline",
+      "continuedev/continue",
+      "openai/codex",
+      "google-gemini/gemini-cli",
+      "mastra-ai/mastra",
+      "BerriAI/litellm",
+      "ollama/ollama"
+    ],
+    "repositories": 55,
+    "q4Repositories": 54,
+    "q4Pooled": 28.3,
+    "q4Median": 9.3,
+    "pooled2026": 17.4
+  },
+  "withoutThirteen": {
+    "excluded": [
+      "cline/cline",
+      "continuedev/continue",
+      "openai/codex",
+      "google-gemini/gemini-cli",
+      "mastra-ai/mastra",
+      "BerriAI/litellm",
+      "ollama/ollama",
+      "langchain-ai/langchain",
+      "run-llama/llama_index",
+      "vercel/ai",
+      "ggml-org/llama.cpp",
+      "open-webui/open-webui",
+      "huggingface/transformers"
+    ],
+    "repositories": 49,
+    "q4Repositories": 48,
+    "q4Pooled": 30.3,
+    "q4Median": 8.4,
+    "pooled2026": 18.4
+  }
+}

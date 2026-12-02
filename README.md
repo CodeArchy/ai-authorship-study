@@ -38,6 +38,7 @@ trailers are all invisible.
 | [classify.mjs](classify.mjs) | Loads the commit classifier: CodeArchy's `classifyCommit` |
 | [tier1-commits.mjs](tier1-commits.mjs) | Tier 1: every non-merge commit on the default branch since 2023-01-01, per quarter and tool |
 | [aggregate.mjs](aggregate.mjs) | Summaries of Tier 1: the trend, the per-repository table |
+| [sensitivity.mjs](sensitivity.mjs) | The headline without the AI-tool projects in the sample (`results/sensitivity.json`) |
 | [concentration.mjs](concentration.mjs) | How many people use AI tools, and how concentrated it is (counts only) |
 | [tier2-lines.mjs](tier2-lines.mjs) | Tier 2: `git blame` on 15 repositories, today's lines last changed in an AI-attributed commit |
 | [charts/](charts) | The trend chart and its script |
