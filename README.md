@@ -89,11 +89,13 @@ values (2026-Q4: 9.3%, first reported as 10.2%). Nothing else changed.
 ## Cite
 
 Archived on Zenodo: **[10.5281/zenodo.24748480](https://doi.org/10.5281/zenodo.24748480)** (always the latest version;
-v1.0.0 is [10.5281/zenodo.24748481](https://doi.org/10.5281/zenodo.24748481)). Or use GitHub's **Cite this repository**
+v1.1.0 is [10.5281/zenodo.24754272](https://doi.org/10.5281/zenodo.24754272)). Or use GitHub's **Cite this repository**
 button (from [CITATION.cff](CITATION.cff)).
 
 > Yinusa, I. K. (2026). *AI-attributed commits in 62 popular open-source repositories, 2023–2026: data and scripts*
-> (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24748481
+> (v1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24754272
+
+v1.0.0 ([10.5281/zenodo.24748481](https://doi.org/10.5281/zenodo.24748481)) reported the median incorrectly; use v1.1.0.
 
 ## Licence
 
