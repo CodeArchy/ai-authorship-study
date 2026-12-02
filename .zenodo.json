@@ -1,10 +1,10 @@
 {
     "title": "AI-attributed commits in 62 popular open-source repositories, 2023–2026: data and scripts",
     "upload_type": "dataset",
-    "description": "<p>How much of popular open-source code did AI coding tools write? This dataset counts every non-merge commit on the default branch of 62 popular open-source repositories from 1 January 2023 to 26 November 2026, and credits a commit to an AI coding tool only when git records it: a Co-authored-by trailer naming the tool, a coding agent's bot account as the author, or a marker the tool adds. It is a lower bound by design.</p><p>It includes per-repository and per-quarter counts by tool (Tier 1), the share of today's lines last changed in an AI-attributed commit for 15 repositories (Tier 2, from git blame), anonymous concentration measures, the scripts that produce them, and a report with the method, caveats and corrections. No names or email addresses of people are stored.</p><p>Data, charts and report: CC BY 4.0. Scripts: MIT.</p>",
+    "description": "<p>How much of popular open-source code did AI coding tools write? This dataset counts every non-merge commit on the default branch of 62 popular open-source repositories from 1 January 2023 to 26 November 2026, and credits a commit to an AI coding tool only when git records it: a Co-authored-by trailer naming the tool, an Assisted-by, Made-with or AI-assisted trailer, a coding agent's bot account as the author, a marker the tool adds, or a link to an agent session. It is a lower bound by design.</p><p>It includes per-repository and per-quarter counts by tool (Tier 1), the share of today's lines last changed in an AI-attributed commit for 15 repositories (Tier 2, from git blame), anonymous concentration measures, the hand validation (labelled samples, an inter-rater agreement check and an ablation of the classifier versions), the scripts that produce them, and a report with the method, caveats and corrections. No names or email addresses of people are stored.</p><p>Version 1.1.0 corrects the median repository share (for an even number of repositories, version 1.0.0 took the upper of the two middle values: 2026-Q4 is 9.3%, not 10.2%) and adds the validation data. Other numbers are unchanged.</p><p>Data, charts and report: CC BY 4.0. Scripts: MIT.</p>",
     "creators": [
         {
-            "name": "Yinusa, I. Kennedy",
+            "name": "Yinusa, Idowu Kennedy",
             "affiliation": "Independent researcher",
             "orcid": "0009-0009-7713-107X"
         }
@@ -26,5 +26,6 @@
             "relation": "isDerivedFrom",
             "resource_type": "software"
         }
-    ]
+    ],
+    "version": "1.1.0"
 }

@@ -4,10 +4,10 @@ title: "AI-attributed commits in 62 popular open-source repositories, 2023–202
 type: dataset
 authors:
   - family-names: Yinusa
-    given-names: I. Kennedy
+    given-names: Idowu Kennedy
     affiliation: Independent researcher
     orcid: "https://orcid.org/0009-0009-7713-107X"
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.24748480
 identifiers:
   - type: doi
@@ -16,7 +16,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24748481
     description: Version 1.0.0
-date-released: 2026-12-01
+date-released: 2026-12-02
 license: CC-BY-4.0
 repository-code: "https://github.com/CodeArchy/ai-authorship-study"
 keywords:
