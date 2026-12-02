@@ -1,0 +1,81 @@
+item,link,your_label (ai-trace / no-trace / uncertain),note
+1,https://github.com/dotnet/runtime/commit/50a0c6423336dfa9f887e9aac74686070cfe6775,ai-trace,
+2,https://github.com/python/cpython/commit/34eca5ac9dddbe215639e28841da1e3304973e92,ai-trace,
+3,https://github.com/BerriAI/litellm/commit/afe61aa0c8bafb6ffb1e4b6a902f96ed8bbd6964,ai-trace,
+4,https://github.com/google-gemini/gemini-cli/commit/c78f2574a2e985daddf88185cd931e327372277f,ai-trace,
+5,https://github.com/n8n-io/n8n/commit/eb1f40e129d0da5d1963714cf704cf77be1ce8bc,ai-trace,
+6,https://github.com/cline/cline/commit/0e1a41133e9ec84839515be3de644880f2374389,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+7,https://github.com/BerriAI/litellm/commit/f4ad6b0f0bd13bad1fd8ee68e6b5463730b50e0e,ai-trace,
+8,https://github.com/n8n-io/n8n/commit/79ecbbd1450640c67eaa47bac3df81053d35de89,ai-trace,
+9,https://github.com/storybookjs/storybook/commit/9d05a2200fdcb02f3064198ab7e8899333597d82,ai-trace,
+10,https://github.com/rust-lang/rust/commit/cc4edc0ad998c736885462c89d930f3d000437ce,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+11,https://github.com/oven-sh/bun/commit/bb14c4e0215c86bc11f7cc59cb38c4c335117276,ai-trace,
+12,https://github.com/BerriAI/litellm/commit/4abae4400614870ad4861a67868cc44f1e6275bd,ai-trace,
+13,https://github.com/home-assistant/core/commit/ed038ac3a9cbeb27fa56ab3be3781db8071d3166,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+14,https://github.com/home-assistant/core/commit/ed038ac3a9cbeb27fa56ab3be3781db8071d3166,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+15,https://github.com/home-assistant/core/commit/c1e5a7ee3e8c65258c48eec306affe0cc0aae173,ai-trace,
+16,https://github.com/home-assistant/core/commit/ac94e8aff3c6353783cc6670adb45596fa8f3ca6,ai-trace,
+17,https://github.com/microsoft/vscode/commit/bca199a6ffc2092a325e9bc1f32b56734a554dc5,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+18,https://github.com/supabase/supabase/commit/833d3cb1d7240f8e63254503e44dc8c85552e0b8,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+19,https://github.com/vercel/ai/commit/4a4e854fa66633dd7ce3f709d1d7aa7ecc693047,ai-trace,
+20,https://github.com/home-assistant/core/commit/ccf2a46297820b81d1c14aec871623e7fee16d19,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+21,https://github.com/supabase/supabase/commit/c9c827b598bea3042720d61360771b2668465c64,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+22,https://github.com/microsoft/vscode/commit/2fb3d5f9a8fd8a5044f0b886fbf4ee8b2b17e9b1,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+23,https://github.com/huggingface/transformers/commit/cd8cc451de4c905f73a66f6a3cc7240ba39f86bc,ai-trace,
+24,https://github.com/zed-industries/zed/commit/7aba1f9691c6b0d08916a2d385d179ba876553a8,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+25,https://github.com/home-assistant/core/commit/34ad95adc652f5f149da265b21109ba8d1990f70,ai-trace,
+26,https://github.com/BerriAI/litellm/commit/6a635cbb64fdf7f567bb26058321447b92fb859e,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+27,https://github.com/BerriAI/litellm/commit/c4ad6194a0aa2009b12d09fb4f5cd8f671c5a423,ai-trace,
+28,https://github.com/home-assistant/core/commit/8b593a8aa68b14f89e4f091242639c18c956bbc4,ai-trace,
+29,https://github.com/mastra-ai/mastra/commit/c61a0a5de4904c88fd8b3718bc26d1be1c2ec6e7,ai-trace,
+30,https://github.com/microsoft/vscode/commit/9c4ef870560ba17e8caad22603e6f38590927ed9,ai-trace,
+31,https://github.com/astral-sh/uv/commit/f7e9a33d48e795fb3d3fa3992a0c4a06842b76c8,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+32,https://github.com/vercel/ai/commit/c1100c45af58ebac9935d2b81354a651100b6e12,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+33,https://github.com/mastra-ai/mastra/commit/261c1a7a7cecb4da3515fc3f5531c6ee8320aa26,ai-trace,
+34,https://github.com/openai/codex/commit/bcd6d9ab6b9f26f85d76d0c680b3f88b367bffa0,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+35,https://github.com/rust-lang/rust/commit/109fa24a322afd7e9de4c3655a17e7239be98a4a,no-trace,requires more deep search
+36,https://github.com/cline/cline/commit/3899469d76da93d6caf4524279abaf1b365412ae,ai-trace,
+37,https://github.com/mastra-ai/mastra/commit/438a9715c8b4398e5eaf8914a1f19dc8a85dc1de,ai-trace,
+38,https://github.com/n8n-io/n8n/commit/8d8ca2fd67fbe3870ac301e0236515ebade21973,ai-trace,
+39,https://github.com/zed-industries/zed/commit/5089b3e147f15fbdd1544e4d4346cc1aa97cdc68,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+40,https://github.com/n8n-io/n8n/commit/1a2ea8262686a857c3e9df50538f8b5839d1e5ae,ai-trace,
+41,https://github.com/home-assistant/core/commit/39922841decf4988ec3a74d8bc96edeb7e318151,ai-trace,
+42,https://github.com/vercel/ai/commit/265cfb307803f2d427fea73398ce07c432189565,ai-trace,
+43,https://github.com/storybookjs/storybook/commit/ccccfc0b0d556f67fae20c93d032e916c2edc646,ai-trace,
+44,https://github.com/rust-lang/rust/commit/5dffd453c272e24cd7bdec106fd76aff3ad83258,no-trace,requires more deep search
+45,https://github.com/home-assistant/core/commit/b19ddb3975325021ba4abae993720584065af8d6,ai-trace,
+46,https://github.com/dotnet/runtime/commit/4a84da2cda2a2d7425d5f30204bc0d4a84aadef0,ai-trace,
+47,https://github.com/storybookjs/storybook/commit/5235b0bee737dd371d7e3dae5a7a8ed04a27b8cf,ai-trace,
+48,https://github.com/openai/codex/commit/683bd170dc36812f73867aa6f421a4a8cf4bd133,no-trace,requires more deep search
+49,https://github.com/remix-run/react-router/commit/017aaf381ca3fb8765bf370472ea8e795a996b65,ai-trace,
+50,https://github.com/home-assistant/core/commit/99b43e74eae78690dbd3e9837f3fb98a15a06fde,ai-trace,
+51,https://github.com/home-assistant/core/commit/715f682387db9c0743bdcef8616c7ecfe3a07d35,ai-trace,
+52,https://github.com/kubernetes/kubernetes/commit/8aab0e53dc90010d0e0a7081b71ea136b259fd68,no-trace,requires more deep search
+53,https://github.com/BerriAI/litellm/commit/15245a5eb7aa590e78e19411d7c6c63fbc6292c3,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+54,https://github.com/ggml-org/llama.cpp/commit/8fc17493c3a2c39e6843e043e6227fb006668600,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+55,https://github.com/mastra-ai/mastra/commit/143d3dff613bdfda8efd43b69af2cc04e357ec6d,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+56,https://github.com/rust-lang/rust/commit/a53c2c5ffc1dfa854b92f7a47fe5191917ffb9c1,no-trace,requires more deep search
+57,https://github.com/langchain-ai/langchain/commit/d41dedae978dfd4e4ee82d57fc1f0c530d827b90,no-trace,requires more deep search
+58,https://github.com/mastra-ai/mastra/commit/6bcfd4786b447b1aa2032ed97d9ed048b7cd917d,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+59,https://github.com/ggml-org/llama.cpp/commit/32e806b9c16ab298ea8ea791c4fc0df390015a09,no-trace,requires more deep search
+60,https://github.com/mastra-ai/mastra/commit/f035c28eac750f0823ca60b12897129ed2765051,ai-trace,
+61,https://github.com/microsoft/vscode/commit/c0f2e898b16593abb270bf06ac9f4256acf3c650,ai-trace,
+62,https://github.com/grafana/grafana/commit/63a8a027e852c7190a75b89e66e24895269363bd,ai-trace,
+63,https://github.com/home-assistant/core/commit/4cfc1d893e1454696a53d4a59bf67797d256c949,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+64,https://github.com/microsoft/vscode/commit/3e137f4a0327eb81883a802faf44cb51382d1b7e,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+65,https://github.com/huggingface/transformers/commit/bbbf45fb9652560de1499e893f6d5bb9f5ee6986,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+66,https://github.com/oven-sh/bun/commit/25e32c1b699996ae937dbd2670c719a1c340ed36,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+67,https://github.com/microsoft/vscode/commit/9be72a189ece7fc889b4ad0617e3e4b7a9dc69ff,ai-trace,
+68,https://github.com/denoland/deno/commit/51f639e6cf368a4c9c43150cf078b042b2f7bcd0,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+69,https://github.com/microsoft/TypeScript/commit/40043583818766c956d8f5897bda78d4cd478f19,ai-trace,
+70,https://github.com/open-webui/open-webui/commit/dacb2c25fdff9ada0bb73335e58fc8013b1d3068,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"
+71,https://github.com/dotnet/runtime/commit/8876fb4e7f985ce2e58779e7ef852e0f3e8ba555,ai-trace,
+72,https://github.com/BerriAI/litellm/commit/d19787e81650965b16dcc13962afea8abbb940e0,no-trace,requires more deep search
+73,https://github.com/gohugoio/hugo/commit/59e0446fe5c7cb8080a3f0736c4453110b89f732,ai-trace,
+74,https://github.com/n8n-io/n8n/commit/1bea41276b0ce848e4ae2f1fa1407f28c995c954,ai-trace,
+75,https://github.com/astral-sh/uv/commit/d71db4f5a81972de58bcbff0338dd1d5e45b0021,ai-trace,
+76,https://github.com/nodejs/node/commit/fd6682c8713e0f8c348ffb427ad48ce20378b150,uncertain,requires more deep search
+77,https://github.com/microsoft/vscode/commit/f3d5c30a414db683115019ab4a38bf55c4fd1d3e,ai-trace,
+78,https://github.com/vercel/next.js/commit/1c1550ca7bb6252c8f9e05edd55eca0e9ad50858,no-trace,requires more deep search
+79,https://github.com/BerriAI/litellm/commit/9939e62b624e9fe3f195afa9faaa163351637539,ai-trace,
+80,https://github.com/python/cpython/commit/5c7445be431698c6764af1246b2f5d7ca5c5c930,no-trace,"confirmed somed aspect of repo does have ai-trace, but not certain for this commit"

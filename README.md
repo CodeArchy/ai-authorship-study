@@ -41,6 +41,7 @@ trailers are all invisible.
 | [concentration.mjs](concentration.mjs) | How many people use AI tools, and how concentrated it is (counts only) |
 | [tier2-lines.mjs](tier2-lines.mjs) | Tier 2: `git blame` on 15 repositories, today's lines last changed in an AI-attributed commit |
 | [charts/](charts) | The trend chart and its script |
+| [validation/](validation) | The hand validation: labelled samples, the 80-commit agreement check (`agreement.mjs` computes κ), and the ablation (`ablation/ablate.mjs`). See [VALIDATION.md](validation/VALIDATION.md) |
 | `results/tier1.json` | Per repository: commits, AI-attributed commits per quarter and tool, and up to 3 example commits per tool (hash, subject, the evidence that matched) |
 | `results/summary.json`, `trend-by-quarter.csv`, `repos-2026.csv` | Output of `aggregate.mjs` |
 | `results/concentration-2026.json` | Output of `concentration.mjs` |
@@ -82,6 +83,8 @@ The validation and every correction are at the end of [REPORT.md](REPORT.md#vali
 classifier as first released counted tool vendors' own staff as their tools (188 commits) and missed conventions such as
 `Assisted-by:` (≈7,000 commits). Both are fixed in CodeArchy ([#102](https://github.com/CodeArchy/codearchy/pull/102)),
 and these results use the fix.
+On 2026-12-02 the median was corrected: for an even number of repositories it had taken the upper of the two middle
+values (2026-Q4: 9.3%, first reported as 10.2%). Nothing else changed.
 
 ## Cite
 
