@@ -1,5 +1,7 @@
 # How much of popular open-source code did AI write?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24748480.svg)](https://doi.org/10.5281/zenodo.24748480)
+
 Commits carrying evidence of an AI coding tool, in 62 popular open-source repositories, from 2023 to 26 November 2026.
 
 ![Commits with evidence of an AI coding tool, per quarter](charts/trend.png)
@@ -83,7 +85,12 @@ and these results use the fix.
 
 ## Cite
 
-Use GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)), or the DOI on the Zenodo record.
+Archived on Zenodo: **[10.5281/zenodo.24748480](https://doi.org/10.5281/zenodo.24748480)** (always the latest version;
+v1.0.0 is [10.5281/zenodo.24748481](https://doi.org/10.5281/zenodo.24748481)). Or use GitHub's **Cite this repository**
+button (from [CITATION.cff](CITATION.cff)).
+
+> Yinusa, I. K. (2026). *AI-attributed commits in 62 popular open-source repositories, 2023–2026: data and scripts*
+> (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24748481
 
 ## Licence
 

@@ -8,6 +8,14 @@ authors:
     affiliation: Independent researcher
     orcid: "https://orcid.org/0009-0009-7713-107X"
 version: 1.0.0
+doi: 10.5281/zenodo.24748480
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24748480
+    description: Concept DOI (always the latest version)
+  - type: doi
+    value: 10.5281/zenodo.24748481
+    description: Version 1.0.0
 date-released: 2026-12-01
 license: CC-BY-4.0
 repository-code: "https://github.com/CodeArchy/ai-authorship-study"
