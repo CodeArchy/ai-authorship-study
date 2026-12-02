@@ -7,7 +7,7 @@ Commits carrying evidence of an AI coding tool, in 62 popular open-source reposi
 ![Commits with evidence of an AI coding tool, per quarter](charts/trend.png)
 
 - AI-attributed commits went from **0.01% in 2024-Q4** to **28.7% of all commits in 2026-Q4** (all 62 repositories pooled).
-- The **median** repository is at **10.2%**. A few very active projects with heavy agent use pull the pooled number up.
+- The **median** repository is at **9.3%**. A few very active projects with heavy agent use pull the pooled number up.
 - **Claude Code (41%)** and **GitHub Copilot (32%)** account for almost three quarters of AI-attributed commits in 2026.
 - In 13 of the 41 repositories with 50 or more AI-attributed commits in 2026, **one person made over half** of them.
 - For 15 repositories, a median **10.7%** of today's lines were last changed in an AI-attributed commit (23.1% pooled, over 40.5 million lines).

@@ -56,18 +56,18 @@ So a **0% does not mean a project doesn't use AI**. It means none of its history
 | 2024-Q4 | 59 | 45,668 | 6 | 0.01% | 0% | 3 |
 | 2025-Q1 | 59 | 49,600 | 56 | 0.1% | 0% | 12 |
 | 2025-Q2 | 60 | 49,469 | 401 | 0.8% | 0% | 22 |
-| 2025-Q3 | 60 | 54,658 | 1,260 | 2.3% | 0.1% | 30 |
+| 2025-Q3 | 60 | 54,658 | 1,260 | 2.3% | 0.04% | 30 |
 | 2025-Q4 | 61 | 53,798 | 1,929 | 3.6% | 0.7% | 40 |
-| 2026-Q1 | 62 | 66,548 | 7,113 | 10.7% | 3.7% | 54 |
+| 2026-Q1 | 62 | 66,548 | 7,113 | 10.7% | 3.4% | 54 |
 | 2026-Q2 | 61 | 67,705 | 9,723 | 14.4% | 5.4% | 54 |
-| 2026-Q3 | 60 | 80,737 | 17,289 | 21.4% | 8.6% | 55 |
-| 2026-Q4* | 60 | 65,966 | 18,925 | **28.7%** | **10.2%** | 50 |
+| 2026-Q3 | 60 | 80,737 | 17,289 | 21.4% | 7.3% | 55 |
+| 2026-Q4* | 60 | 65,966 | 18,925 | **28.7%** | **9.3%** | 50 |
 
 \* to 26 November. Full table: `results/trend-by-quarter.csv`. 2023 had 2 AI-attributed commits (Aider, in LiteLLM); 2024 had 9.
 
-- **2026 so far:** 53,054 of 280,987 commits (**18.9%**) carry AI evidence. 50 of the 62 repos are at 1% or more, and 23 are at 10% or more.
+- **2026 so far:** 53,054 of 280,987 commits (**18.9%**) carry AI evidence. (The quarterly table leaves out repository-quarters with fewer than 20 commits, 31 commits and 4 AI-attributed in 2026, so its rows sum to 280,956 and 53,050.) 50 of the 62 repos are at 1% or more, and 23 are at 10% or more.
 - **Pooled vs typical.** A few very active projects with heavy agent use (VS Code, .NET, n8n, LiteLLM, Home Assistant)
-  pull the pooled share up. The **median** project is at about **10%** in the latest quarter. Quote both.
+  pull the pooled share up. The **median** project is at about **9%** in the latest quarter. Quote both.
 - Commit volume grew too: 2026-Q3 had 48% more commits than 2025-Q3 across the same projects.
 
 ### 2. Two tools account for almost three quarters of it
@@ -99,7 +99,7 @@ Each ecosystem tends to have one tool: Microsoft's repos (VS Code, TypeScript, .
 | nodejs/node | 21.7% | Codex, OpenCode, Claude Code (almost all via `Assisted-by:`) |
 
 At the other end, under 1% in 2026: rust-lang/rust, angular, tokio, terraform, kubernetes, fastapi, golang/go, ollama,
-pydantic; and 0 in Vue, Django and Spring Boot. All 62 are in `results/repos-2026.csv`.
+pydantic; 1 commit in Spring Boot; and none in Vue or Django. All 62 are in `results/repos-2026.csv`.
 
 ### 4. It's concentrated in a few people
 
@@ -153,6 +153,10 @@ were last changed in an AI-attributed commit. That's 40.5 million lines.
 - Not "project Y doesn't use AI". Say "no evidence in its history".
 - No individual names, ever. The concentration numbers are anonymous on purpose.
 - Not a quality judgement: the study says nothing about whether AI-attributed code is better or worse.
+- Not "open source as a whole". The 62 are popular projects, and 13 of them build AI or LLM tools (Cline, Continue,
+  Codex, Gemini CLI, Mastra, LiteLLM, Ollama, LangChain, LlamaIndex, Vercel AI SDK, llama.cpp, Open WebUI,
+  Transformers). They move the headline little: without them, 2026-Q4 is 30.3% pooled and 8.4% median (all 62: 28.7%
+  and 9.3%); without the seven AI coding tools and gateways alone, 28.3% and 9.3%.
 
 ## Validation and corrections
 
@@ -177,7 +181,7 @@ structured traces are found (≈96% of all declarations).
 | | As released (≤2.2.0) | + staff fix | As used (v2) |
 |---|---:|---:|---:|
 | 2026-Q4 pooled | 25.7% | 25.7% | **28.7%** |
-| 2026-Q4 median repo | 5.2% | 4.6% | **10.2%** |
+| 2026-Q4 median repo | 4.9% | 4.5% | **9.3%** |
 | 2026, all commits | 16.6% | 16.5% | **18.9%** |
 | nodejs/node, 2026 | 0.5% | 0.5% | **21.7%** |
 | ggml-org/llama.cpp, 2026 | 0.7% | 0.7% | 11.7% |
@@ -186,3 +190,8 @@ structured traces are found (≈96% of all declarations).
 
 An earlier version of this report (first published 2026-12-01) used the released classifier, with history up to each
 repo's head on 26 November; the correction on 2026-12-01 first removed the vendor-staff commits only. Both are superseded by v2.
+
+**Correction, 2026-12-02: the median.** With an even number of repositories, `aggregate.mjs` took the upper of the two
+middle values instead of their mean. The true median is a little lower: 2026-Q4 **9.3%** (was reported as 10.2%), and
+4.9% / 4.5% for the earlier classifiers (reported as 5.2% / 4.6%). Pooled shares, per-repository shares and every other
+number are unchanged. Found while reviewing the paper.

@@ -25,7 +25,9 @@ const trend = quarters.map((q) => {
         for (const [a, n] of Object.entries(x.agents)) agents[a] = (agents[a] ?? 0) + n;
     }
     shares.sort((a, b) => a - b);
-    const median = shares.length ? shares[Math.floor(shares.length / 2)] : 0;
+    // The median of an even count is the mean of the two middle values.
+    const m = shares.length >> 1;
+    const median = !shares.length ? 0 : shares.length % 2 ? shares[m] : (shares[m - 1] + shares[m]) / 2;
     return { quarter: q, repos: active, commits, aiCommits: ai, pooledShare: +pct(ai, commits).toFixed(2), medianRepoShare: +median.toFixed(2), reposWithAnyAI: using, agents };
 });
 

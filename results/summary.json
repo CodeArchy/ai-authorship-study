@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:22:18.910Z",
+  "generatedAt": "2026-12-02T15:17:07.618Z",
   "totals": {
     "repos": 62,
     "commits": 860042,
@@ -167,7 +167,7 @@
       "commits": 54658,
       "aiCommits": 1260,
       "pooledShare": 2.31,
-      "medianRepoShare": 0.08,
+      "medianRepoShare": 0.04,
       "reposWithAnyAI": 30,
       "agents": {
         "copilot": 481,
@@ -221,7 +221,7 @@
       "commits": 66548,
       "aiCommits": 7113,
       "pooledShare": 10.69,
-      "medianRepoShare": 3.71,
+      "medianRepoShare": 3.35,
       "reposWithAnyAI": 54,
       "agents": {
         "copilot": 2254,
@@ -277,7 +277,7 @@
       "commits": 80737,
       "aiCommits": 17289,
       "pooledShare": 21.41,
-      "medianRepoShare": 8.6,
+      "medianRepoShare": 7.26,
       "reposWithAnyAI": 55,
       "agents": {
         "codex": 219,
@@ -305,7 +305,7 @@
       "commits": 65966,
       "aiCommits": 18925,
       "pooledShare": 28.69,
-      "medianRepoShare": 10.23,
+      "medianRepoShare": 9.31,
       "reposWithAnyAI": 50,
       "agents": {
         "claude-code": 8836,
